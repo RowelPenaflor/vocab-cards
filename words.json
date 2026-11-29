@@ -1,0 +1,203 @@
+[
+  {
+    "word": "crucial",
+    "meaning": "extremely important; necessary for success",
+    "partners": [
+      { "phrase": "crucial to", "example": "Training is *crucial to* the mission." },
+      { "phrase": "a crucial role", "example": "Good NCOs play *a crucial role* in every unit." },
+      { "phrase": "a crucial moment", "example": "The last minute of the game was *a crucial moment*." },
+      { "phrase": "absolutely crucial", "example": "Sleep is *absolutely crucial* for recovery." }
+    ],
+    "sentences": [
+      { "prompt": "Good communication is *very important* to the mission.", "answer": "Good communication is *crucial* to the mission." },
+      { "prompt": "The first five minutes of the game are a *very important* moment.", "answer": "The first five minutes of the game are a *crucial* moment." }
+    ]
+  },
+  {
+    "word": "arduous",
+    "meaning": "very difficult and tiring; needs a lot of effort over time",
+    "partners": [
+      { "phrase": "an arduous task", "example": "Cleaning up the old database was *an arduous task*." },
+      { "phrase": "an arduous journey", "example": "The drive through the snowstorm was *an arduous journey*." },
+      { "phrase": "long and arduous", "example": "Learning a new language is a *long and arduous* process." }
+    ],
+    "sentences": [
+      { "prompt": "Finishing my degree while serving was a long and *very hard* task.", "answer": "Finishing my degree while serving was a long and *arduous* task." },
+      { "prompt": "The ruck march was *difficult and tiring*.", "answer": "The ruck march was *arduous*." }
+    ]
+  },
+  {
+    "word": "enhance",
+    "meaning": "to improve something or make it better",
+    "partners": [
+      { "phrase": "enhance skills", "example": "Shadowing practice helps *enhance skills* like pronunciation and rhythm." },
+      { "phrase": "enhance performance", "example": "Good sleep can *enhance performance* on the fitness test." },
+      { "phrase": "greatly enhance", "example": "The new feature will *greatly enhance* the app." },
+      { "phrase": "enhance the experience", "example": "Clear audio will *enhance the experience* for users." }
+    ],
+    "sentences": [
+      { "prompt": "Daily practice will *improve* my speaking skills.", "answer": "Daily practice will *enhance* my speaking skills." },
+      { "prompt": "Adding a dark mode will *make the app better for users*.", "answer": "Adding a dark mode will *enhance the user experience*." }
+    ]
+  },
+  {
+    "word": "escalate",
+    "meaning": "to become more serious, or to send a problem to a higher level",
+    "partners": [
+      { "phrase": "escalate an issue", "example": "If the ticket isn't solved in two days, *escalate the issue* to your supervisor." },
+      { "phrase": "escalate to", "example": "The help desk will *escalate* the problem *to* the network team." },
+      { "phrase": "escalate quickly", "example": "Small arguments can *escalate quickly* if nobody steps in." },
+      { "phrase": "tensions escalate", "example": "*Tensions escalated* after the referee's call." }
+    ],
+    "sentences": [
+      { "prompt": "If the network problem isn't fixed today, I'll *send it up* to the next level.", "answer": "If the network problem isn't fixed today, I'll *escalate it* to the next level." },
+      { "prompt": "The argument quickly *got worse*.", "answer": "The argument quickly *escalated*." }
+    ]
+  },
+  {
+    "word": "demonstrate",
+    "meaning": "to show clearly, with proof or an example",
+    "partners": [
+      { "phrase": "demonstrate how", "example": "The instructor will *demonstrate how* to set up the radio." },
+      { "phrase": "clearly demonstrate", "example": "The results *clearly demonstrate* that the plan works." },
+      { "phrase": "demonstrate the ability to", "example": "Every leader must *demonstrate the ability to* stay calm under pressure." }
+    ],
+    "sentences": [
+      { "prompt": "My portfolio will *show* that I can build real apps.", "answer": "My portfolio will *demonstrate* that I can build real apps." },
+      { "prompt": "Can you *show us* how the new system works?", "answer": "Can you *demonstrate* how the new system works?" }
+    ]
+  },
+  {
+    "word": "facilitate",
+    "meaning": "to make something easier or help it happen",
+    "partners": [
+      { "phrase": "facilitate a meeting", "example": "I was asked to *facilitate a meeting* with the contractors." },
+      { "phrase": "facilitate communication", "example": "Shared calendars *facilitate communication* between sections." },
+      { "phrase": "facilitate decision-making", "example": "Clear data *facilitates decision-making* for commanders." }
+    ],
+    "sentences": [
+      { "prompt": "I will *lead the meeting and help everyone share their ideas*.", "answer": "I will *facilitate* the meeting." },
+      { "prompt": "The new dashboard *makes it easier for leaders to make decisions*.", "answer": "The new dashboard *facilitates decision-making* for leaders." }
+    ]
+  },
+  {
+    "word": "consequence",
+    "meaning": "a result of an action, often a bad one",
+    "partners": [
+      { "phrase": "face the consequences", "example": "If you break the rules, you'll *face the consequences*." },
+      { "phrase": "serious consequences", "example": "A small mistake in the code can have *serious consequences*." },
+      { "phrase": "as a consequence", "example": "He skipped practice, and *as a consequence*, he didn't start the game." },
+      { "phrase": "unintended consequences", "example": "The new policy had some *unintended consequences*." }
+    ],
+    "sentences": [
+      { "prompt": "If you skip the safety check, there will be serious *results*.", "answer": "If you skip the safety check, there will be serious *consequences*." },
+      { "prompt": "He was late again and had to *deal with the results*.", "answer": "He was late again and had to *face the consequences*." }
+    ]
+  },
+  {
+    "word": "transform",
+    "meaning": "to change something completely, usually for the better",
+    "partners": [
+      { "phrase": "transform into", "example": "The old warehouse was *transformed into* a gym." },
+      { "phrase": "completely transform", "example": "One good habit can *completely transform* your day." },
+      { "phrase": "transform the way", "example": "AI is *transforming the way* people write code." }
+    ],
+    "sentences": [
+      { "prompt": "Learning to code completely *changed* my career.", "answer": "Learning to code completely *transformed* my career." },
+      { "prompt": "The team *turned* the old storage room into an office.", "answer": "The team *transformed* the old storage room into an office." }
+    ]
+  },
+  {
+    "word": "marginal",
+    "meaning": "very small; not important or not large",
+    "partners": [
+      { "phrase": "a marginal improvement", "example": "The new router gave only *a marginal improvement* in speed." },
+      { "phrase": "a marginal difference", "example": "There is only *a marginal difference* between the two laptops." },
+      { "phrase": "marginal gains", "example": "Top athletes focus on *marginal gains*, small improvements that add up." }
+    ],
+    "sentences": [
+      { "prompt": "The update made only a *small* improvement in speed.", "answer": "The update made only a *marginal* improvement in speed." },
+      { "prompt": "The difference between the two options is *very small*.", "answer": "The difference between the two options is *marginal*." }
+    ]
+  },
+  {
+    "word": "renowned",
+    "meaning": "famous and respected for something",
+    "partners": [
+      { "phrase": "renowned for", "example": "Kansas City is *renowned for* its barbecue." },
+      { "phrase": "world-renowned", "example": "She trained under a *world-renowned* coach." },
+      { "phrase": "internationally renowned", "example": "The museum is *internationally renowned* for its art collection." }
+    ],
+    "sentences": [
+      { "prompt": "That restaurant is *famous* for its barbecue.", "answer": "That restaurant is *renowned* for its barbecue." },
+      { "prompt": "She is a speaker who is *famous all over the world*.", "answer": "She is a *world-renowned* speaker." }
+    ]
+  },
+  {
+    "word": "indispensable",
+    "meaning": "so important that you cannot do without it",
+    "partners": [
+      { "phrase": "indispensable to", "example": "The IT team is *indispensable to* daily operations." },
+      { "phrase": "indispensable for", "example": "A compass is *indispensable for* land navigation." },
+      { "phrase": "absolutely indispensable", "example": "Coffee is *absolutely indispensable* in the morning." },
+      { "phrase": "an indispensable tool", "example": "Git is *an indispensable tool* for developers." }
+    ],
+    "sentences": [
+      { "prompt": "He is someone the team *cannot do without*.", "answer": "He is *indispensable* to the team." },
+      { "prompt": "VS Code is a tool *I can't work without*.", "answer": "VS Code is an *indispensable* tool for my work." }
+    ]
+  },
+  {
+    "word": "dissimilar",
+    "meaning": "not the same; different",
+    "partners": [
+      { "phrase": "dissimilar to", "example": "The new model is quite *dissimilar to* the old one." },
+      { "phrase": "very dissimilar", "example": "The two cultures are *very dissimilar*." },
+      { "phrase": "not dissimilar to", "example": "Leading a team is *not dissimilar to* coaching a soccer team." }
+    ],
+    "sentences": [
+      { "prompt": "The two jobs are very *different from each other*.", "answer": "The two jobs are very *dissimilar*." },
+      { "prompt": "Coding is not that *different from* solving puzzles.", "answer": "Coding is not *dissimilar to* solving puzzles." }
+    ]
+  },
+  {
+    "word": "explicit",
+    "meaning": "stated very clearly and directly, leaving no doubt",
+    "partners": [
+      { "phrase": "explicit instructions", "example": "The commander gave *explicit instructions* not to leave the area." },
+      { "phrase": "explicit permission", "example": "You need *explicit permission* to install software on a government computer." },
+      { "phrase": "make it explicit", "example": "Let's *make it explicit* who is responsible for each task." }
+    ],
+    "sentences": [
+      { "prompt": "The instructions were *very clear and left no room for doubt*.", "answer": "The instructions were *explicit*." },
+      { "prompt": "You need *clear, direct* permission before you use the equipment.", "answer": "You need *explicit* permission before you use the equipment." }
+    ]
+  },
+  {
+    "word": "detrimental",
+    "meaning": "causing harm or damage",
+    "partners": [
+      { "phrase": "detrimental to", "example": "Too much screen time at night is *detrimental to* sleep." },
+      { "phrase": "a detrimental effect", "example": "Stress can have *a detrimental effect* on your health." },
+      { "phrase": "potentially detrimental", "example": "Skipping security updates is *potentially detrimental* to the network." }
+    ],
+    "sentences": [
+      { "prompt": "Too little sleep is *bad for* your health.", "answer": "Too little sleep is *detrimental to* your health." },
+      { "prompt": "Skipping practice had a *harmful* effect on our performance.", "answer": "Skipping practice had a *detrimental* effect on our performance." }
+    ]
+  },
+  {
+    "word": "beneficial",
+    "meaning": "helpful; having a good effect",
+    "partners": [
+      { "phrase": "beneficial for", "example": "Stretching is *beneficial for* preventing injuries." },
+      { "phrase": "beneficial to", "example": "The new schedule is *beneficial to* everyone on the team." },
+      { "phrase": "mutually beneficial", "example": "The partnership is *mutually beneficial* for both companies." },
+      { "phrase": "highly beneficial", "example": "Practicing with native speakers is *highly beneficial*." }
+    ],
+    "sentences": [
+      { "prompt": "Reading every day is *good for* your vocabulary.", "answer": "Reading every day is *beneficial for* your vocabulary." },
+      { "prompt": "The deal is *good for both sides*.", "answer": "The deal is *mutually beneficial*." }
+    ]
+  }
+]

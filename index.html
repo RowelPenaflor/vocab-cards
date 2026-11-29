@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vocab Cards</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+    }
+    header {
+      width: 100%;
+      max-width: 480px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    h1 { font-size: 1.4rem; margin: 8px 0 4px; }
+    #mute-btn {
+      flex: 0 0 auto;
+      padding: 8px 14px;
+      font-size: 0.9rem;
+      background: #334155;
+      color: #e2e8f0;
+    }
+    #mute-btn.muted { background: #7f1d1d; color: #fecaca; }
+    #counter { width: 100%; max-width: 480px; color: #94a3b8; font-size: 0.9rem; margin: 0 0 16px; }
+    #card {
+      width: 100%;
+      max-width: 480px;
+      min-height: 220px;
+      padding: 24px;
+      background: #1e293b;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+    .label {
+      margin: 0 0 6px;
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #94a3b8;
+    }
+    #prompt { margin: 0; font-size: 1.25rem; line-height: 1.5; }
+    #back { margin-top: 20px; padding-top: 20px; border-top: 1px solid #334155; }
+    #answer { margin: 0 0 16px; font-size: 1.2rem; line-height: 1.5; color: #86efac; }
+    .hl {
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 5px;
+    }
+    #prompt .hl { text-decoration-color: #fbbf24; }
+    #answer .hl { text-decoration-color: #4ade80; }
+    #word { margin: 0 0 4px; font-size: 1.6rem; color: #fbbf24; }
+    #meaning { margin: 0 0 16px; color: #cbd5e1; }
+    #partners { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    #partners li {
+      padding: 10px 14px;
+      background: #334155;
+      border-radius: 12px;
+      cursor: pointer;
+    }
+    .partner-phrase { display: block; font-weight: 600; color: #fbbf24; margin-bottom: 4px; }
+    .partner-example { display: block; line-height: 1.45; color: #e2e8f0; }
+    .partner-example .hl { text-decoration-color: #fbbf24; }
+    .controls { width: 100%; max-width: 480px; display: flex; gap: 10px; margin-top: 16px; }
+    button {
+      flex: 1;
+      padding: 14px;
+      font-size: 1rem;
+      font-weight: 600;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+    }
+    .speak { flex: 0 0 auto; padding: 14px 18px; background: #334155; color: #e2e8f0; }
+    #flip-btn { background: #3b82f6; color: #ffffff; }
+    #again-btn { background: #ef4444; color: #ffffff; }
+    #gotit-btn { background: #22c55e; color: #0f172a; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Vocab Cards</h1>
+    <button id="mute-btn" aria-label="Toggle sound">🔊 Sound on</button>
+  </header>
+  <p id="counter"></p>
+
+  <div id="card">
+    <p class="label">Upgrade this sentence</p>
+    <p id="prompt">Loading...</p>
+
+    <div id="back" hidden>
+      <p class="label">Answer</p>
+      <p id="answer"></p>
+      <h2 id="word"></h2>
+      <p id="meaning"></p>
+      <p class="label">Word partners</p>
+      <ul id="partners"></ul>
+    </div>
+  </div>
+
+  <div class="controls" id="front-controls">
+    <button id="speak-front-btn" class="speak" aria-label="Speak sentence">🔊</button>
+    <button id="flip-btn">Show Answer</button>
+  </div>
+
+  <div class="controls" id="back-controls" hidden>
+    <button id="speak-back-btn" class="speak" aria-label="Speak answer">🔊</button>
+    <button id="again-btn">Again</button>
+    <button id="gotit-btn">Got it</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
