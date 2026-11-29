@@ -17,23 +17,35 @@
       background: #0f172a;
       color: #e2e8f0;
     }
-    header {
+    header, .wrap {
       width: 100%;
       max-width: 480px;
+    }
+    header {
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 8px;
     }
     h1 { font-size: 1.4rem; margin: 8px 0 4px; }
-    #mute-btn {
+    .header-buttons { display: flex; gap: 8px; }
+    .small-btn {
       flex: 0 0 auto;
-      padding: 8px 14px;
-      font-size: 0.9rem;
+      padding: 8px 12px;
+      font-size: 0.85rem;
       background: #334155;
       color: #e2e8f0;
     }
     #mute-btn.muted { background: #7f1d1d; color: #fecaca; }
-    #counter { width: 100%; max-width: 480px; color: #94a3b8; font-size: 0.9rem; margin: 0 0 16px; }
+    #counter { color: #94a3b8; font-size: 0.9rem; margin: 4px 0 10px; }
+    #progress {
+      height: 6px;
+      margin-bottom: 16px;
+      background: #1e293b;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    #progress-bar { height: 100%; width: 0; background: #22c55e; transition: width 0.3s; }
     #card {
       width: 100%;
       max-width: 480px;
@@ -63,12 +75,7 @@
     #word { margin: 0 0 4px; font-size: 1.6rem; color: #fbbf24; }
     #meaning { margin: 0 0 16px; color: #cbd5e1; }
     #partners { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
-    #partners li {
-      padding: 10px 14px;
-      background: #334155;
-      border-radius: 12px;
-      cursor: pointer;
-    }
+    #partners li { padding: 10px 14px; background: #334155; border-radius: 12px; cursor: pointer; }
     .partner-phrase { display: block; font-weight: 600; color: #fbbf24; margin-bottom: 4px; }
     .partner-example { display: block; line-height: 1.45; color: #e2e8f0; }
     .partner-example .hl { text-decoration-color: #fbbf24; }
@@ -84,41 +91,85 @@
     }
     .speak { flex: 0 0 auto; padding: 14px 18px; background: #334155; color: #e2e8f0; }
     #flip-btn { background: #3b82f6; color: #ffffff; }
-    #again-btn { background: #ef4444; color: #ffffff; }
+    #next-btn { background: #475569; color: #ffffff; }
     #gotit-btn { background: #22c55e; color: #0f172a; }
+
+    #learned-panel {
+      width: 100%;
+      max-width: 480px;
+      padding: 20px;
+      background: #1e293b;
+      border-radius: 16px;
+    }
+    #learned-panel h2 { margin: 0 0 4px; font-size: 1.2rem; }
+    #learned-panel p { margin: 0 0 14px; color: #94a3b8; font-size: 0.9rem; }
+    #learned-list { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    #learned-list li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 14px;
+      background: #334155;
+      border-radius: 12px;
+    }
+    #learned-list li span { font-weight: 600; color: #fbbf24; }
+    .putback-btn { flex: 0 0 auto; padding: 8px 12px; font-size: 0.85rem; background: #475569; color: #ffffff; }
+    .panel-actions { display: flex; gap: 10px; margin-top: 16px; }
+    #close-learned-btn { background: #3b82f6; color: #ffffff; }
+    #reset-btn { background: #7f1d1d; color: #fecaca; }
     [hidden] { display: none !important; }
   </style>
 </head>
 <body>
   <header>
     <h1>Vocab Cards</h1>
-    <button id="mute-btn" aria-label="Toggle sound">🔊 Sound on</button>
+    <div class="header-buttons">
+      <button id="learned-btn" class="small-btn">✅ Learned</button>
+      <button id="mute-btn" class="small-btn" aria-label="Toggle sound">🔊 Sound on</button>
+    </div>
   </header>
-  <p id="counter"></p>
 
-  <div id="card">
-    <p class="label">Upgrade this sentence</p>
-    <p id="prompt">Loading...</p>
+  <div class="wrap">
+    <p id="counter"></p>
+    <div id="progress"><div id="progress-bar"></div></div>
+  </div>
 
-    <div id="back" hidden>
-      <p class="label">Answer</p>
-      <p id="answer"></p>
-      <h2 id="word"></h2>
-      <p id="meaning"></p>
-      <p class="label">Word partners</p>
-      <ul id="partners"></ul>
+  <div id="practice-view" class="wrap">
+    <div id="card">
+      <p class="label" id="front-label">Upgrade this sentence</p>
+      <p id="prompt">Loading...</p>
+
+      <div id="back" hidden>
+        <p class="label">Answer</p>
+        <p id="answer"></p>
+        <h2 id="word"></h2>
+        <p id="meaning"></p>
+        <p class="label">Word partners</p>
+        <ul id="partners"></ul>
+      </div>
+    </div>
+
+    <div class="controls" id="front-controls">
+      <button id="speak-front-btn" class="speak" aria-label="Speak sentence">🔊</button>
+      <button id="flip-btn">Show Answer</button>
+    </div>
+
+    <div class="controls" id="back-controls" hidden>
+      <button id="speak-back-btn" class="speak" aria-label="Speak answer">🔊</button>
+      <button id="next-btn">Next</button>
+      <button id="gotit-btn">Got it</button>
     </div>
   </div>
 
-  <div class="controls" id="front-controls">
-    <button id="speak-front-btn" class="speak" aria-label="Speak sentence">🔊</button>
-    <button id="flip-btn">Show Answer</button>
-  </div>
-
-  <div class="controls" id="back-controls" hidden>
-    <button id="speak-back-btn" class="speak" aria-label="Speak answer">🔊</button>
-    <button id="again-btn">Again</button>
-    <button id="gotit-btn">Got it</button>
+  <div id="learned-panel" hidden>
+    <h2>Learned words</h2>
+    <p>Tap "Put back" to return a word to practice.</p>
+    <ul id="learned-list"></ul>
+    <div class="panel-actions">
+      <button id="close-learned-btn">Back to practice</button>
+      <button id="reset-btn">Put all back</button>
+    </div>
   </div>
 
   <script src="app.js"></script>
