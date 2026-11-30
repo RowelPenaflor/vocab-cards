@@ -1,15 +1,22 @@
-// Vocab Cards: random-pick flashcards with a saved "learned" pile
+// Vocab Cards: 10-word learning loop with a saved learned pile and review
 
-const STORAGE_LEARNED = "vocabCardsLearned";
+const STORAGE_PROGRESS = "vocabCardsProgress";
+const STORAGE_OLD_LEARNED = "vocabCardsLearned";
 const STORAGE_MUTED = "vocabCardsMuted";
-const RECENT_LIMIT = 10;
+const SET_SIZE = 10;
+const CORRECT_TO_LEARN = 2;
+const REVIEW_EVERY = 10;
 
 let cards = [];
-let learned = new Set(loadJSON(STORAGE_LEARNED, []));
+let byWord = new Map();
+let progress = { learning: [], learned: [], streak: {} };
 let muted = loadJSON(STORAGE_MUTED, false) === true;
-let recent = [];
 let currentCard = null;
 let currentSentence = null;
+let isReview = false;
+let cardsShown = 0;
+let lastWord = null;
+let recentReviews = [];
 
 const el = (id) => document.getElementById(id);
 
@@ -31,18 +38,53 @@ function saveJSON(key, value) {
   }
 }
 
-function saveLearned() {
-  saveJSON(STORAGE_LEARNED, [...learned]);
+function saveProgress() {
+  saveJSON(STORAGE_PROGRESS, progress);
 }
 
-// Load card data; bypass cache so newly added words appear
+// Load saved progress, migrate the older learned list, and drop unknown words
+function restoreProgress() {
+  const saved = loadJSON(STORAGE_PROGRESS, null);
+  if (saved && Array.isArray(saved.learning) && Array.isArray(saved.learned)) {
+    progress = { learning: saved.learning, learned: saved.learned, streak: saved.streak || {} };
+  } else {
+    progress.learned = loadJSON(STORAGE_OLD_LEARNED, []);
+  }
+  const known = (w) => byWord.has(w);
+  progress.learned = [...new Set(progress.learned.filter(known))];
+  progress.learning = [...new Set(progress.learning.filter((w) => known(w) && !progress.learned.includes(w)))];
+  Object.keys(progress.streak).forEach((w) => {
+    if (!progress.learning.includes(w)) delete progress.streak[w];
+  });
+}
+
+// Words not yet in learning or learned
+function bankWords() {
+  const used = new Set([...progress.learning, ...progress.learned]);
+  return cards.map((c) => c.word).filter((w) => !used.has(w));
+}
+
+// Top up the learning set with random words from the bank
+function refillLearning() {
+  const bank = bankWords();
+  while (progress.learning.length < SET_SIZE && bank.length > 0) {
+    const i = Math.floor(Math.random() * bank.length);
+    progress.learning.push(bank.splice(i, 1)[0]);
+  }
+  saveProgress();
+}
+
+function randomFrom(list) {
+  return list[Math.floor(Math.random() * list.length)];
+}
+
 async function loadCards() {
   try {
     const response = await fetch("words.json", { cache: "no-store" });
     cards = await response.json();
-    const known = new Set(cards.map((c) => c.word));
-    learned = new Set([...learned].filter((w) => known.has(w)));
-    saveLearned();
+    byWord = new Map(cards.map((c) => [c.word, c]));
+    restoreProgress();
+    refillLearning();
     pickNext();
   } catch (error) {
     el("prompt").textContent = "Could not load words.json.";
@@ -50,31 +92,33 @@ async function loadCards() {
   }
 }
 
-// Cards still in practice
-function activeCards() {
-  return cards.filter((c) => !learned.has(c.word));
-}
-
-// Pick a random active card, avoiding recently shown ones when possible
+// Choose the next card: mostly the learning set, sometimes a learned word for review
 function pickNext() {
-  const pool = activeCards();
+  refillLearning();
   updateCounter();
+  cardsShown += 1;
 
-  if (pool.length === 0) {
+  const reviewDue = cardsShown % REVIEW_EVERY === 0 && progress.learned.length > 0;
+  if (reviewDue || (progress.learning.length === 0 && progress.learned.length > 0)) {
+    let pool = progress.learned.filter((w) => !recentReviews.includes(w));
+    if (pool.length === 0) pool = progress.learned;
+    const word = randomFrom(pool);
+    recentReviews.push(word);
+    while (recentReviews.length > Math.min(5, progress.learned.length - 1)) recentReviews.shift();
+    if (progress.learning.length > 0 || reviewDue) {
+      showCard(byWord.get(word), true);
+      return;
+    }
+  }
+
+  if (progress.learning.length === 0) {
     showAllLearned();
     return;
   }
 
-  let choices = pool.filter((c) => !recent.includes(c.word));
-  if (choices.length === 0) choices = pool.filter((c) => c !== currentCard);
-  if (choices.length === 0) choices = pool;
-
-  currentCard = choices[Math.floor(Math.random() * choices.length)];
-  recent.push(currentCard.word);
-  const limit = Math.min(RECENT_LIMIT, Math.max(pool.length - 1, 0));
-  while (recent.length > limit) recent.shift();
-
-  showCard(currentCard);
+  let pool = progress.learning.filter((w) => w !== lastWord);
+  if (pool.length === 0) pool = progress.learning;
+  showCard(byWord.get(randomFrom(pool)), false);
 }
 
 // Render text with *marked* segments as underlined spans
@@ -126,9 +170,21 @@ function renderPartners(partners) {
   });
 }
 
-function showCard(card) {
-  currentSentence =
-    card.sentences[Math.floor(Math.random() * card.sentences.length)];
+function showCard(card, review) {
+  currentCard = card;
+  isReview = review;
+  lastWord = card.word;
+  currentSentence = card.sentences[Math.floor(Math.random() * card.sentences.length)];
+
+  const status = el("card-status");
+  status.hidden = false;
+  status.classList.toggle("review", review);
+  if (review) {
+    status.textContent = "Review";
+  } else {
+    const streak = progress.streak[card.word] || 0;
+    status.textContent = "Learning · " + streak + " of " + CORRECT_TO_LEARN + " correct";
+  }
 
   el("front-label").hidden = false;
   renderMarked(el("prompt"), currentSentence.prompt);
@@ -137,18 +193,19 @@ function showCard(card) {
   el("meaning").textContent = card.meaning;
   renderPartners(card.partners);
 
+  el("again-btn").textContent = review ? "Still learning" : "Again";
   el("back").hidden = true;
   el("back-controls").hidden = true;
   el("front-controls").hidden = false;
-  el("flip-btn").hidden = false;
   updateSoundUI();
 }
 
 function showAllLearned() {
   currentCard = null;
+  el("card-status").hidden = true;
   el("front-label").hidden = true;
   el("prompt").textContent =
-    "You've learned all " + cards.length + " words! Open ✅ Learned to put some back for review.";
+    "You've learned all " + cards.length + " words! Open ✅ Learned to practice some again.";
   el("back").hidden = true;
   el("back-controls").hidden = true;
   el("front-controls").hidden = true;
@@ -156,9 +213,9 @@ function showAllLearned() {
 
 function updateCounter() {
   const total = cards.length;
-  const done = learned.size;
+  const done = progress.learned.length;
   el("counter").textContent =
-    "Learned " + done + " of " + total + " · " + (total - done) + " left to practice";
+    "Learning " + progress.learning.length + " · Learned " + done + " · Bank " + bankWords().length;
   el("progress-bar").style.width = total ? (done / total) * 100 + "%" : "0";
   el("learned-btn").textContent = "✅ Learned (" + done + ")";
 }
@@ -170,16 +227,32 @@ function flipCard() {
   speakBack();
 }
 
-// Keep the card in practice and move on
-function nextCard() {
+// Missed it: reset the streak, or pull a reviewed word back into learning
+function again() {
+  if (!currentCard) return;
+  const w = currentCard.word;
+  if (isReview) {
+    progress.learned = progress.learned.filter((x) => x !== w);
+    if (!progress.learning.includes(w)) progress.learning.push(w);
+  }
+  progress.streak[w] = 0;
+  saveProgress();
   pickNext();
 }
 
-// Move the card to the learned pile
+// Knew it: count toward learned, or keep a reviewed word in the learned pile
 function gotIt() {
   if (!currentCard) return;
-  learned.add(currentCard.word);
-  saveLearned();
+  const w = currentCard.word;
+  if (!isReview) {
+    progress.streak[w] = (progress.streak[w] || 0) + 1;
+    if (progress.streak[w] >= CORRECT_TO_LEARN) {
+      progress.learning = progress.learning.filter((x) => x !== w);
+      if (!progress.learned.includes(w)) progress.learned.push(w);
+      delete progress.streak[w];
+    }
+  }
+  saveProgress();
   pickNext();
 }
 
@@ -194,14 +267,13 @@ function openLearned() {
 function closeLearned() {
   el("learned-panel").hidden = true;
   el("practice-view").hidden = false;
-  if (!currentCard || learned.has(currentCard.word)) pickNext();
-  else updateCounter();
+  pickNext();
 }
 
 function renderLearnedList() {
   const list = el("learned-list");
   list.innerHTML = "";
-  const words = cards.map((c) => c.word).filter((w) => learned.has(w)).sort();
+  const words = [...progress.learned].sort();
 
   if (words.length === 0) {
     const item = document.createElement("li");
@@ -217,8 +289,10 @@ function renderLearnedList() {
     btn.className = "putback-btn";
     btn.textContent = "Put back";
     btn.addEventListener("click", () => {
-      learned.delete(word);
-      saveLearned();
+      progress.learned = progress.learned.filter((x) => x !== word);
+      if (!progress.learning.includes(word)) progress.learning.push(word);
+      progress.streak[word] = 0;
+      saveProgress();
       updateCounter();
       renderLearnedList();
     });
@@ -226,14 +300,13 @@ function renderLearnedList() {
     item.appendChild(btn);
     list.appendChild(item);
   });
-
-  el("reset-btn").hidden = words.length === 0;
 }
 
-function resetLearned() {
-  if (!window.confirm("Put all learned words back into practice?")) return;
-  learned.clear();
-  saveLearned();
+function resetAll() {
+  if (!window.confirm("Start over? All words go back to the bank.")) return;
+  progress = { learning: [], learned: [], streak: {} };
+  saveProgress();
+  refillLearning();
   updateCounter();
   renderLearnedList();
 }
@@ -284,11 +357,11 @@ function toggleMute() {
 el("mute-btn").addEventListener("click", toggleMute);
 el("learned-btn").addEventListener("click", openLearned);
 el("close-learned-btn").addEventListener("click", closeLearned);
-el("reset-btn").addEventListener("click", resetLearned);
+el("reset-btn").addEventListener("click", resetAll);
 el("speak-front-btn").addEventListener("click", speakFront);
 el("speak-back-btn").addEventListener("click", speakBack);
 el("flip-btn").addEventListener("click", flipCard);
-el("next-btn").addEventListener("click", nextCard);
+el("again-btn").addEventListener("click", again);
 el("gotit-btn").addEventListener("click", gotIt);
 
 updateSoundUI();

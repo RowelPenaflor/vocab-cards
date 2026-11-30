@@ -91,7 +91,18 @@
     }
     .speak { flex: 0 0 auto; padding: 14px 18px; background: #334155; color: #e2e8f0; }
     #flip-btn { background: #3b82f6; color: #ffffff; }
-    #next-btn { background: #475569; color: #ffffff; }
+    #again-btn { background: #ef4444; color: #ffffff; }
+    .status {
+      display: inline-block;
+      margin: 0 0 12px;
+      padding: 4px 10px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      border-radius: 999px;
+      background: #334155;
+      color: #cbd5e1;
+    }
+    .status.review { background: #7c2d12; color: #fed7aa; }
     #gotit-btn { background: #22c55e; color: #0f172a; }
 
     #learned-panel {
@@ -137,6 +148,7 @@
 
   <div id="practice-view" class="wrap">
     <div id="card">
+      <p class="status" id="card-status"></p>
       <p class="label" id="front-label">Upgrade this sentence</p>
       <p id="prompt">Loading...</p>
 
@@ -157,18 +169,18 @@
 
     <div class="controls" id="back-controls" hidden>
       <button id="speak-back-btn" class="speak" aria-label="Speak answer">🔊</button>
-      <button id="next-btn">Next</button>
+      <button id="again-btn">Again</button>
       <button id="gotit-btn">Got it</button>
     </div>
   </div>
 
   <div id="learned-panel" hidden>
     <h2>Learned words</h2>
-    <p>Tap "Put back" to return a word to practice.</p>
+    <p>Tap "Put back" to practice a word again.</p>
     <ul id="learned-list"></ul>
     <div class="panel-actions">
       <button id="close-learned-btn">Back to practice</button>
-      <button id="reset-btn">Put all back</button>
+      <button id="reset-btn">Start over</button>
     </div>
   </div>
 

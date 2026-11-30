@@ -1889,5 +1889,2878 @@
       { "prompt": "I *really value and love* the time I spend with my family.", "answer": "I *cherish* the time I spend with my family." },
       { "prompt": "She *treasures* her grandmother's ring.", "answer": "She *cherishes* her grandmother's ring." }
     ]
+  },
+  {
+    "word": "denounce",
+    "meaning": "to criticize someone or something strongly and publicly",
+    "partners": [
+      { "phrase": "publicly denounce", "example": "The mayor *publicly denounced* the attack." },
+      { "phrase": "denounce as", "example": "Critics *denounced* the plan *as* a waste of money." },
+      { "phrase": "strongly denounce", "example": "Leaders *strongly denounced* the violence." }
+    ],
+    "sentences": [
+      { "prompt": "The senator *strongly criticized in public* the new law.", "answer": "The senator *denounced* the new law." },
+      { "prompt": "Many players *spoke out against* the racist comments.", "answer": "Many players *denounced* the racist comments." }
+    ]
+  },
+  {
+    "word": "despot",
+    "meaning": "a ruler who uses power in a cruel and unfair way",
+    "partners": [
+      { "phrase": "a ruthless despot", "example": "The country was ruled by *a ruthless despot*." },
+      { "phrase": "overthrow a despot", "example": "The people rose up to *overthrow the despot*." },
+      { "phrase": "petty despot", "example": "The manager acted like *a petty despot* in his small office." }
+    ],
+    "sentences": [
+      { "prompt": "The country suffered under a *cruel ruler with total power*.", "answer": "The country suffered under a *despot*." },
+      { "prompt": "The *cruel dictator* jailed anyone who disagreed.", "answer": "The *despot* jailed anyone who disagreed." }
+    ]
+  },
+  {
+    "word": "didactic",
+    "meaning": "intended to teach a lesson, sometimes too much like a lecture",
+    "partners": [
+      { "phrase": "didactic purpose", "example": "The story has a clear *didactic purpose*." },
+      { "phrase": "overly didactic", "example": "The movie felt *overly didactic*, like a long lesson." },
+      { "phrase": "didactic approach", "example": "The instructor takes a *didactic approach* with new soldiers." }
+    ],
+    "sentences": [
+      { "prompt": "The children's book is *meant to teach a lesson*.", "answer": "The children's book is *didactic*." },
+      { "prompt": "His speech sounded *too much like a lecture*.", "answer": "His speech sounded *too didactic*." }
+    ]
+  },
+  {
+    "word": "diligent",
+    "meaning": "hardworking and careful",
+    "partners": [
+      { "phrase": "a diligent worker", "example": "She is *a diligent worker* who never misses a detail." },
+      { "phrase": "diligent effort", "example": "*Diligent effort* paid off on the exam." },
+      { "phrase": "diligent in", "example": "He is *diligent in* checking every report." }
+    ],
+    "sentences": [
+      { "prompt": "She is a *hardworking and careful* student.", "answer": "She is a *diligent* student." },
+      { "prompt": "His *careful, steady* work earned him a promotion.", "answer": "His *diligent* work earned him a promotion." }
+    ]
+  },
+  {
+    "word": "disparage",
+    "meaning": "to speak about someone or something as if they have little value",
+    "partners": [
+      { "phrase": "disparage someone's work", "example": "Never *disparage* a teammate's *work* in public." },
+      { "phrase": "disparaging remarks", "example": "He made *disparaging remarks* about the new hires." },
+      { "phrase": "disparage the competition", "example": "Good companies don't *disparage the competition*." }
+    ],
+    "sentences": [
+      { "prompt": "He always *talks badly about* his coworkers.", "answer": "He always *disparages* his coworkers." },
+      { "prompt": "Don't *put down* other people's ideas.", "answer": "Don't *disparage* other people's ideas." }
+    ]
+  },
+  {
+    "word": "ebullient",
+    "meaning": "cheerful and full of energy",
+    "partners": [
+      { "phrase": "an ebullient personality", "example": "Her *ebullient personality* lights up the room." },
+      { "phrase": "in an ebullient mood", "example": "The team was *in an ebullient mood* after the win." },
+      { "phrase": "ebullient crowd", "example": "*An ebullient crowd* greeted the soldiers at the airport." }
+    ],
+    "sentences": [
+      { "prompt": "The host was *cheerful and full of energy*.", "answer": "The host was *ebullient*." },
+      { "prompt": "She gave a *very lively and happy* speech.", "answer": "She gave an *ebullient* speech." }
+    ]
+  },
+  {
+    "word": "eccentric",
+    "meaning": "strange or unusual in a way that is interesting",
+    "partners": [
+      { "phrase": "an eccentric neighbor", "example": "Our *eccentric neighbor* keeps twenty cats." },
+      { "phrase": "eccentric behavior", "example": "His *eccentric behavior* surprised the new staff." },
+      { "phrase": "slightly eccentric", "example": "My uncle is *slightly eccentric*, but very kind." }
+    ],
+    "sentences": [
+      { "prompt": "The professor had some *strange and unusual* habits.", "answer": "The professor had some *eccentric* habits." },
+      { "prompt": "She wears *unusual, odd* hats to every meeting.", "answer": "She wears *eccentric* hats to every meeting." }
+    ]
+  },
+  {
+    "word": "egregious",
+    "meaning": "extremely bad and obvious",
+    "partners": [
+      { "phrase": "an egregious error", "example": "The report had *an egregious error* on the first page." },
+      { "phrase": "egregious violation", "example": "That was *an egregious violation* of the rules." },
+      { "phrase": "most egregious", "example": "The *most egregious* problem was the missing data." }
+    ],
+    "sentences": [
+      { "prompt": "That was a *really bad and obvious* mistake.", "answer": "That was an *egregious* mistake." },
+      { "prompt": "The referee missed a *terrible, obvious* foul.", "answer": "The referee missed an *egregious* foul." }
+    ]
+  },
+  {
+    "word": "embellish",
+    "meaning": "to decorate something; also to add untrue details to a story",
+    "partners": [
+      { "phrase": "embellish the truth", "example": "He tends to *embellish the truth* when he tells stories." },
+      { "phrase": "embellish a story", "example": "Fishermen love to *embellish a story*." },
+      { "phrase": "embellished with", "example": "The cake was *embellished with* gold flowers." }
+    ],
+    "sentences": [
+      { "prompt": "He *added fake details to* his war stories.", "answer": "He *embellished* his war stories." },
+      { "prompt": "She *decorated* the dress with small pearls.", "answer": "She *embellished* the dress with small pearls." }
+    ]
+  },
+  {
+    "word": "empathy",
+    "meaning": "the ability to understand and share another person's feelings",
+    "partners": [
+      { "phrase": "show empathy", "example": "Good leaders *show empathy* for their soldiers." },
+      { "phrase": "lack of empathy", "example": "His *lack of empathy* hurt the team." },
+      { "phrase": "deep empathy", "example": "She has *deep empathy* for people in trouble." }
+    ],
+    "sentences": [
+      { "prompt": "She *understands how others feel*, which makes her a great nurse.", "answer": "Her *empathy* makes her a great nurse." },
+      { "prompt": "Try to *feel what they are going through*.", "answer": "Try to *show empathy*." }
+    ]
+  },
+  {
+    "word": "eradicate",
+    "meaning": "to remove or destroy something completely",
+    "partners": [
+      { "phrase": "eradicate disease", "example": "Vaccines helped *eradicate disease* like smallpox." },
+      { "phrase": "eradicate poverty", "example": "The program aims to *eradicate poverty* in the region." },
+      { "phrase": "completely eradicate", "example": "We need to *completely eradicate* the bug from the code." }
+    ],
+    "sentences": [
+      { "prompt": "The goal is to *get rid of completely* all the errors.", "answer": "The goal is to *eradicate* all the errors." },
+      { "prompt": "They *totally destroyed* the weeds in the garden.", "answer": "They *eradicated* the weeds in the garden." }
+    ]
+  },
+  {
+    "word": "esoteric",
+    "meaning": "understood by only a small group of people with special knowledge",
+    "partners": [
+      { "phrase": "esoteric knowledge", "example": "Coding used to be *esoteric knowledge*." },
+      { "phrase": "esoteric topic", "example": "He gave a talk on an *esoteric topic*." },
+      { "phrase": "highly esoteric", "example": "The manual is *highly esoteric*." }
+    ],
+    "sentences": [
+      { "prompt": "The lecture was about a *topic only experts understand*.", "answer": "The lecture was about an *esoteric* topic." },
+      { "prompt": "His jokes are *too specialized for most people to get*.", "answer": "His jokes are *esoteric*." }
+    ]
+  },
+  {
+    "word": "exacerbate",
+    "meaning": "to make a problem or bad situation worse",
+    "partners": [
+      { "phrase": "exacerbate the problem", "example": "Yelling will only *exacerbate the problem*." },
+      { "phrase": "exacerbate tension", "example": "His comments *exacerbated tension* in the office." },
+      { "phrase": "further exacerbate", "example": "The rain *further exacerbated* the flooding." }
+    ],
+    "sentences": [
+      { "prompt": "Skipping sleep will *make* your stress *worse*.", "answer": "Skipping sleep will *exacerbate* your stress." },
+      { "prompt": "The delay *made* the situation *even worse*.", "answer": "The delay *exacerbated* the situation." }
+    ]
+  },
+  {
+    "word": "fallacious",
+    "meaning": "based on false or wrong ideas or reasoning",
+    "partners": [
+      { "phrase": "fallacious argument", "example": "That's a *fallacious argument*." },
+      { "phrase": "fallacious reasoning", "example": "His conclusion rests on *fallacious reasoning*." },
+      { "phrase": "entirely fallacious", "example": "The claim is *entirely fallacious*." }
+    ],
+    "sentences": [
+      { "prompt": "His argument was *based on wrong reasoning*.", "answer": "His argument was *fallacious*." },
+      { "prompt": "That idea is *built on false facts*.", "answer": "That idea is *fallacious*." }
+    ]
+  },
+  {
+    "word": "fastidious",
+    "meaning": "very careful about details; hard to please",
+    "partners": [
+      { "phrase": "fastidious about", "example": "He is *fastidious about* keeping his uniform clean." },
+      { "phrase": "fastidious attention", "example": "She pays *fastidious attention* to detail." },
+      { "phrase": "fastidious eater", "example": "My nephew is a *fastidious eater*." }
+    ],
+    "sentences": [
+      { "prompt": "She is *very picky about details* in her reports.", "answer": "She is *fastidious* about her reports." },
+      { "prompt": "He is *extremely careful about* cleanliness.", "answer": "He is *fastidious about* cleanliness." }
+    ]
+  },
+  {
+    "word": "fervent",
+    "meaning": "having or showing very strong feelings",
+    "partners": [
+      { "phrase": "fervent supporter", "example": "She is a *fervent supporter* of the local team." },
+      { "phrase": "fervent hope", "example": "It is my *fervent hope* that we succeed." },
+      { "phrase": "fervent belief", "example": "He has a *fervent belief* in hard work." }
+    ],
+    "sentences": [
+      { "prompt": "He is a *very passionate* fan of the team.", "answer": "He is a *fervent* fan of the team." },
+      { "prompt": "She made a *strong, emotional* plea for help.", "answer": "She made a *fervent* plea for help." }
+    ]
+  },
+  {
+    "word": "frivolous",
+    "meaning": "not serious or important; silly",
+    "partners": [
+      { "phrase": "frivolous spending", "example": "Cut *frivolous spending* to save money." },
+      { "phrase": "frivolous lawsuit", "example": "The judge dismissed the *frivolous lawsuit*." },
+      { "phrase": "frivolous comment", "example": "He made a *frivolous comment* during a serious meeting." }
+    ],
+    "sentences": [
+      { "prompt": "Stop wasting money on *silly, unimportant* things.", "answer": "Stop wasting money on *frivolous* things." },
+      { "prompt": "That question was *not serious*.", "answer": "That question was *frivolous*." }
+    ]
+  },
+  {
+    "word": "grandiose",
+    "meaning": "too big or impressive in a way that seems unrealistic",
+    "partners": [
+      { "phrase": "grandiose plans", "example": "He always has *grandiose plans* but never finishes them." },
+      { "phrase": "grandiose ideas", "example": "Her *grandiose ideas* scared the investors." },
+      { "phrase": "grandiose style", "example": "The building has a *grandiose style*." }
+    ],
+    "sentences": [
+      { "prompt": "His plans were *too big and unrealistic*.", "answer": "His plans were *grandiose*." },
+      { "prompt": "They built a *huge, showy* house.", "answer": "They built a *grandiose* house." }
+    ]
+  },
+  {
+    "word": "grievous",
+    "meaning": "very serious or severe",
+    "partners": [
+      { "phrase": "grievous error", "example": "Ignoring the warning was a *grievous error*." },
+      { "phrase": "grievous injury", "example": "He suffered a *grievous injury* in the crash." },
+      { "phrase": "grievous loss", "example": "The team suffered a *grievous loss*." }
+    ],
+    "sentences": [
+      { "prompt": "That was a *very serious* mistake.", "answer": "That was a *grievous* mistake." },
+      { "prompt": "Her death was a *terrible, painful* loss for the family.", "answer": "Her death was a *grievous* loss for the family." }
+    ]
+  },
+  {
+    "word": "hackneyed",
+    "meaning": "used too much and no longer interesting or original",
+    "partners": [
+      { "phrase": "hackneyed phrase", "example": "'Think outside the box' is a *hackneyed phrase*." },
+      { "phrase": "hackneyed plot", "example": "The movie had a *hackneyed plot*." },
+      { "phrase": "hackneyed clich\u00e9", "example": "Avoid *hackneyed clich\u00e9s* in your writing." }
+    ],
+    "sentences": [
+      { "prompt": "His speech was full of *overused, boring* phrases.", "answer": "His speech was full of *hackneyed* phrases." },
+      { "prompt": "The story was *old and not original*.", "answer": "The story was *hackneyed*." }
+    ]
+  },
+  {
+    "word": "hapless",
+    "meaning": "unlucky and helpless",
+    "partners": [
+      { "phrase": "hapless victim", "example": "The *hapless victim* lost all his money." },
+      { "phrase": "hapless team", "example": "The *hapless team* lost again." },
+      { "phrase": "hapless driver", "example": "A *hapless driver* got stuck in the snow." }
+    ],
+    "sentences": [
+      { "prompt": "The *unlucky* tourist lost his passport twice.", "answer": "The *hapless* tourist lost his passport twice." },
+      { "prompt": "The *unlucky and helpless* goalkeeper let in five goals.", "answer": "The *hapless* goalkeeper let in five goals." }
+    ]
+  },
+  {
+    "word": "blunder",
+    "meaning": "a careless and stupid mistake",
+    "partners": [
+      { "phrase": "a costly blunder", "example": "Sending the wrong file was *a costly blunder*." },
+      { "phrase": "make a blunder", "example": "I *made a blunder* in the briefing." },
+      { "phrase": "a major blunder", "example": "The decision was *a major blunder*." }
+    ],
+    "sentences": [
+      { "prompt": "Forgetting the deadline was a *big, careless mistake*.", "answer": "Forgetting the deadline was a *blunder*." },
+      { "prompt": "The goalkeeper made a *silly mistake*.", "answer": "The goalkeeper made a *blunder*." }
+    ]
+  },
+  {
+    "word": "aesthetic",
+    "meaning": "related to beauty and how things look; a visual style",
+    "partners": [
+      { "phrase": "aesthetic appeal", "example": "The app has strong *aesthetic appeal*." },
+      { "phrase": "aesthetic value", "example": "The old bridge has great *aesthetic value*." },
+      { "phrase": "minimalist aesthetic", "example": "I like the *minimalist aesthetic* of the room." }
+    ],
+    "sentences": [
+      { "prompt": "I like the *look and style* of this website.", "answer": "I like the *aesthetic* of this website." },
+      { "prompt": "The changes were *only about appearance*.", "answer": "The changes were *purely aesthetic*." }
+    ]
+  },
+  {
+    "word": "pragmatic",
+    "meaning": "practical and realistic",
+    "partners": [
+      { "phrase": "a pragmatic approach", "example": "We need *a pragmatic approach* to this problem." },
+      { "phrase": "pragmatic solution", "example": "She found a *pragmatic solution*." },
+      { "phrase": "pragmatic leader", "example": "He is a *pragmatic leader* who focuses on results." }
+    ],
+    "sentences": [
+      { "prompt": "Let's be *practical and realistic* about the budget.", "answer": "Let's be *pragmatic* about the budget." },
+      { "prompt": "He made a *sensible, practical* decision.", "answer": "He made a *pragmatic* decision." }
+    ]
+  },
+  {
+    "word": "lethargic",
+    "meaning": "tired and without energy",
+    "partners": [
+      { "phrase": "feel lethargic", "example": "I *feel lethargic* after a big lunch." },
+      { "phrase": "lethargic and sluggish", "example": "The heat made everyone *lethargic and sluggish*." },
+      { "phrase": "lethargic economy", "example": "The *lethargic economy* is slowly recovering." }
+    ],
+    "sentences": [
+      { "prompt": "I felt *tired and slow* all morning.", "answer": "I felt *lethargic* all morning." },
+      { "prompt": "The team looked *without energy* in the second half.", "answer": "The team looked *lethargic* in the second half." }
+    ]
+  },
+  {
+    "word": "dexterous",
+    "meaning": "skillful, especially with the hands",
+    "partners": [
+      { "phrase": "dexterous hands", "example": "A surgeon needs *dexterous hands*." },
+      { "phrase": "dexterous player", "example": "He is a *dexterous player* with the ball." },
+      { "phrase": "manually dexterous", "example": "Mechanics must be *manually dexterous*." }
+    ],
+    "sentences": [
+      { "prompt": "She is *very skillful with her hands*.", "answer": "She is *dexterous*." },
+      { "prompt": "The *skillful* technician fixed the radio quickly.", "answer": "The *dexterous* technician fixed the radio quickly." }
+    ]
+  },
+  {
+    "word": "ethereal",
+    "meaning": "extremely light and delicate, almost not of this world",
+    "partners": [
+      { "phrase": "ethereal beauty", "example": "The fog gave the lake an *ethereal beauty*." },
+      { "phrase": "ethereal voice", "example": "She sings with an *ethereal voice*." },
+      { "phrase": "ethereal glow", "example": "The moon cast an *ethereal glow*." }
+    ],
+    "sentences": [
+      { "prompt": "Her singing was *light and heavenly*.", "answer": "Her singing was *ethereal*." },
+      { "prompt": "The morning mist looked *magical and delicate*.", "answer": "The morning mist looked *ethereal*." }
+    ]
+  },
+  {
+    "word": "melancholy",
+    "meaning": "a deep, quiet sadness",
+    "partners": [
+      { "phrase": "a sense of melancholy", "example": "*A sense of melancholy* filled the room." },
+      { "phrase": "melancholy mood", "example": "Rainy days put me in a *melancholy mood*." },
+      { "phrase": "deep melancholy", "example": "He fell into a *deep melancholy* after the move." }
+    ],
+    "sentences": [
+      { "prompt": "The song has a *quiet, sad* feeling.", "answer": "The song has a *melancholy* feeling." },
+      { "prompt": "She felt *sad and thoughtful* on her last day.", "answer": "She felt *melancholy* on her last day." }
+    ]
+  },
+  {
+    "word": "cynical",
+    "meaning": "believing people are only motivated by self-interest; distrustful",
+    "partners": [
+      { "phrase": "cynical about", "example": "Many voters are *cynical about* politics." },
+      { "phrase": "a cynical view", "example": "He has *a cynical view* of the world." },
+      { "phrase": "deeply cynical", "example": "She became *deeply cynical* after years in the job." }
+    ],
+    "sentences": [
+      { "prompt": "He *doesn't trust anyone's good intentions*.", "answer": "He is *cynical*." },
+      { "prompt": "People have become *distrustful* about promises from leaders.", "answer": "People have become *cynical* about promises from leaders." }
+    ]
+  },
+  {
+    "word": "grim",
+    "meaning": "very serious, gloomy, or unpleasant",
+    "partners": [
+      { "phrase": "grim news", "example": "We received *grim news* about the budget." },
+      { "phrase": "grim reality", "example": "The *grim reality* is that we're behind schedule." },
+      { "phrase": "look grim", "example": "The forecast *looks grim*." }
+    ],
+    "sentences": [
+      { "prompt": "The doctor had a *serious and worried* face.", "answer": "The doctor had a *grim* face." },
+      { "prompt": "The future looks *dark and bad*.", "answer": "The future looks *grim*." }
+    ]
+  },
+  {
+    "word": "imminent",
+    "meaning": "about to happen very soon",
+    "partners": [
+      { "phrase": "imminent danger", "example": "The hikers were in *imminent danger*." },
+      { "phrase": "imminent threat", "example": "The storm is an *imminent threat*." },
+      { "phrase": "imminent arrival", "example": "We're preparing for the general's *imminent arrival*." }
+    ],
+    "sentences": [
+      { "prompt": "The storm is *about to hit very soon*.", "answer": "The storm is *imminent*." },
+      { "prompt": "An announcement is *coming any moment now*.", "answer": "An announcement is *imminent*." }
+    ]
+  },
+  {
+    "word": "jovial",
+    "meaning": "cheerful and friendly",
+    "partners": [
+      { "phrase": "jovial mood", "example": "Everyone was in a *jovial mood* at the party." },
+      { "phrase": "jovial host", "example": "Our *jovial host* told funny stories." },
+      { "phrase": "warm and jovial", "example": "The new supervisor is *warm and jovial*." }
+    ],
+    "sentences": [
+      { "prompt": "Grandpa was *happy and friendly* at dinner.", "answer": "Grandpa was *jovial* at dinner." },
+      { "prompt": "He has a *cheerful* laugh.", "answer": "He has a *jovial* laugh." }
+    ]
+  },
+  {
+    "word": "nefarious",
+    "meaning": "wicked or criminal",
+    "partners": [
+      { "phrase": "nefarious purposes", "example": "The data could be used for *nefarious purposes*." },
+      { "phrase": "nefarious activities", "example": "Police uncovered their *nefarious activities*." },
+      { "phrase": "nefarious scheme", "example": "The villain had a *nefarious scheme*." }
+    ],
+    "sentences": [
+      { "prompt": "The hackers had *evil and criminal* plans.", "answer": "The hackers had *nefarious* plans." },
+      { "prompt": "They were involved in *illegal, wicked* business.", "answer": "They were involved in *nefarious* business." }
+    ]
+  },
+  {
+    "word": "postpone",
+    "meaning": "to move an event to a later time",
+    "partners": [
+      { "phrase": "postpone a meeting", "example": "We had to *postpone the meeting* until Friday." },
+      { "phrase": "postpone indefinitely", "example": "The game was *postponed indefinitely*." },
+      { "phrase": "postpone until", "example": "The trip is *postponed until* spring." }
+    ],
+    "sentences": [
+      { "prompt": "Let's *delay* the meeting until next week.", "answer": "Let's *postpone* the meeting until next week." },
+      { "prompt": "The game was *moved to a later date* because of rain.", "answer": "The game was *postponed* because of rain." }
+    ]
+  },
+  {
+    "word": "perspective",
+    "meaning": "a particular way of seeing or thinking about something",
+    "partners": [
+      { "phrase": "from my perspective", "example": "*From my perspective*, the plan is too risky." },
+      { "phrase": "gain perspective", "example": "Traveling helps you *gain perspective*." },
+      { "phrase": "put things in perspective", "example": "Losing a game *puts things in perspective*." }
+    ],
+    "sentences": [
+      { "prompt": "From my *point of view*, we need more time.", "answer": "From my *perspective*, we need more time." },
+      { "prompt": "Talking to veterans gave me a *new way of seeing* things.", "answer": "Talking to veterans gave me a *new perspective*." }
+    ]
+  },
+  {
+    "word": "mimic",
+    "meaning": "to copy the way someone speaks or acts",
+    "partners": [
+      { "phrase": "mimic sounds", "example": "Parrots can *mimic sounds*." },
+      { "phrase": "mimic someone's accent", "example": "He can *mimic* his boss's *accent*." },
+      { "phrase": "mimic real conditions", "example": "The training is designed to *mimic real conditions*." }
+    ],
+    "sentences": [
+      { "prompt": "Kids often *copy* their parents' habits.", "answer": "Kids often *mimic* their parents' habits." },
+      { "prompt": "Shadowing means you *copy the way* native speakers talk.", "answer": "Shadowing means you *mimic* native speakers." }
+    ]
+  },
+  {
+    "word": "convey",
+    "meaning": "to communicate or express an idea or feeling",
+    "partners": [
+      { "phrase": "convey a message", "example": "The picture *conveys a* strong *message*." },
+      { "phrase": "convey meaning", "example": "Tone of voice helps *convey meaning*." },
+      { "phrase": "convey emotion", "example": "Good actors *convey emotion* without words." }
+    ],
+    "sentences": [
+      { "prompt": "It's hard to *get across* my ideas in English.", "answer": "It's hard to *convey* my ideas in English." },
+      { "prompt": "Please *pass on* my thanks to the team.", "answer": "Please *convey* my thanks to the team." }
+    ]
+  },
+  {
+    "word": "enigma",
+    "meaning": "a person or thing that is mysterious and hard to understand",
+    "partners": [
+      { "phrase": "a complete enigma", "example": "Her decision is *a complete enigma* to me." },
+      { "phrase": "remain an enigma", "example": "The cause of the crash *remains an enigma*." },
+      { "phrase": "something of an enigma", "example": "The new manager is *something of an enigma*." }
+    ],
+    "sentences": [
+      { "prompt": "He is a *mystery* to his coworkers.", "answer": "He is an *enigma* to his coworkers." },
+      { "prompt": "Why the system failed is still a *puzzle*.", "answer": "Why the system failed is still an *enigma*." }
+    ]
+  },
+  {
+    "word": "clandestine",
+    "meaning": "done in secret, often because it is illegal or not allowed",
+    "partners": [
+      { "phrase": "clandestine meeting", "example": "They held a *clandestine meeting* at night." },
+      { "phrase": "clandestine operation", "example": "The *clandestine operation* lasted months." },
+      { "phrase": "clandestine affair", "example": "The movie is about a *clandestine affair*." }
+    ],
+    "sentences": [
+      { "prompt": "They met in a *secret* location.", "answer": "They met in a *clandestine* location." },
+      { "prompt": "The group ran a *hidden, secret* operation.", "answer": "The group ran a *clandestine* operation." }
+    ]
+  },
+  {
+    "word": "anticipate",
+    "meaning": "to expect something and prepare for it",
+    "partners": [
+      { "phrase": "anticipate problems", "example": "Good planners *anticipate problems*." },
+      { "phrase": "anticipate demand", "example": "Stores *anticipate demand* before the holidays." },
+      { "phrase": "eagerly anticipated", "example": "The *eagerly anticipated* game sold out." }
+    ],
+    "sentences": [
+      { "prompt": "We *expect* a big crowd tonight.", "answer": "We *anticipate* a big crowd tonight." },
+      { "prompt": "She *saw* the question *coming* and prepared an answer.", "answer": "She *anticipated* the question and prepared an answer." }
+    ]
+  },
+  {
+    "word": "diminish",
+    "meaning": "to become smaller or less important",
+    "partners": [
+      { "phrase": "diminish the value", "example": "Scratches *diminish the value* of the car." },
+      { "phrase": "diminishing returns", "example": "After ten hours, studying gives *diminishing returns*." },
+      { "phrase": "greatly diminish", "example": "The medicine *greatly diminished* the pain." }
+    ],
+    "sentences": [
+      { "prompt": "The pain will *get smaller* over time.", "answer": "The pain will *diminish* over time." },
+      { "prompt": "His interest in the game *became less*.", "answer": "His interest in the game *diminished*." }
+    ]
+  },
+  {
+    "word": "elucidate",
+    "meaning": "to explain something clearly",
+    "partners": [
+      { "phrase": "elucidate the meaning", "example": "Can you *elucidate the meaning* of this rule?" },
+      { "phrase": "further elucidate", "example": "Let me *further elucidate* my point." },
+      { "phrase": "help elucidate", "example": "The chart *helps elucidate* the trend." }
+    ],
+    "sentences": [
+      { "prompt": "Could you *explain more clearly* what you mean?", "answer": "Could you *elucidate* what you mean?" },
+      { "prompt": "The teacher *made* the theory *clear*.", "answer": "The teacher *elucidated* the theory." }
+    ]
+  },
+  {
+    "word": "integrate",
+    "meaning": "to combine things so they work together",
+    "partners": [
+      { "phrase": "integrate into", "example": "New soldiers need time to *integrate into* the unit." },
+      { "phrase": "fully integrated", "example": "The new system is *fully integrated* with the old one." },
+      { "phrase": "integrate data", "example": "We need to *integrate data* from three sources." }
+    ],
+    "sentences": [
+      { "prompt": "We need to *combine* the two systems.", "answer": "We need to *integrate* the two systems." },
+      { "prompt": "She *fit in* well with the team.", "answer": "She *integrated* well into the team." }
+    ]
+  },
+  {
+    "word": "substantiate",
+    "meaning": "to prove that something is true with evidence",
+    "partners": [
+      { "phrase": "substantiate a claim", "example": "You need data to *substantiate a claim*." },
+      { "phrase": "evidence to substantiate", "example": "There's no *evidence to substantiate* the rumor." },
+      { "phrase": "fully substantiated", "example": "The report was *fully substantiated*." }
+    ],
+    "sentences": [
+      { "prompt": "Can you *prove* your claim with data?", "answer": "Can you *substantiate* your claim with data?" },
+      { "prompt": "The witness *supported with evidence* her story.", "answer": "The witness *substantiated* her story." }
+    ]
+  },
+  {
+    "word": "alter",
+    "meaning": "to change something, usually a little",
+    "partners": [
+      { "phrase": "alter the plan", "example": "We had to *alter the plan* because of weather." },
+      { "phrase": "slightly alter", "example": "She *slightly altered* the design." },
+      { "phrase": "alter course", "example": "The ship *altered course* to avoid the storm." }
+    ],
+    "sentences": [
+      { "prompt": "We *changed* the schedule a little.", "answer": "We *altered* the schedule a little." },
+      { "prompt": "The tailor *made changes to* my uniform.", "answer": "The tailor *altered* my uniform." }
+    ]
+  },
+  {
+    "word": "rescind",
+    "meaning": "to officially cancel a decision, law, or offer",
+    "partners": [
+      { "phrase": "rescind an offer", "example": "The company *rescinded* the job *offer*." },
+      { "phrase": "rescind a decision", "example": "The board *rescinded the decision*." },
+      { "phrase": "rescind an order", "example": "The commander *rescinded the order*." }
+    ],
+    "sentences": [
+      { "prompt": "The company *took back* the job offer.", "answer": "The company *rescinded* the job offer." },
+      { "prompt": "They *officially cancelled* the new rule.", "answer": "They *rescinded* the new rule." }
+    ]
+  },
+  {
+    "word": "implement",
+    "meaning": "to put a plan or decision into action",
+    "partners": [
+      { "phrase": "implement a plan", "example": "We will *implement the plan* next month." },
+      { "phrase": "implement changes", "example": "The unit *implemented changes* after the inspection." },
+      { "phrase": "fully implemented", "example": "The new policy is now *fully implemented*." }
+    ],
+    "sentences": [
+      { "prompt": "We need to *put* the new policy *into action*.", "answer": "We need to *implement* the new policy." },
+      { "prompt": "The team *applied* the new process last week.", "answer": "The team *implemented* the new process last week." }
+    ]
+  },
+  {
+    "word": "impediment",
+    "meaning": "something that blocks progress",
+    "partners": [
+      { "phrase": "a major impediment", "example": "Cost is *a major impediment* to the project." },
+      { "phrase": "impediment to", "example": "Fear is the biggest *impediment to* learning." },
+      { "phrase": "speech impediment", "example": "He overcame a *speech impediment* as a child." }
+    ],
+    "sentences": [
+      { "prompt": "Lack of money is a *big barrier* to growth.", "answer": "Lack of money is a *major impediment* to growth." },
+      { "prompt": "The language was an *obstacle* to making friends.", "answer": "The language was an *impediment* to making friends." }
+    ]
+  },
+  {
+    "word": "framework",
+    "meaning": "a basic structure or set of ideas that supports something",
+    "partners": [
+      { "phrase": "legal framework", "example": "The *legal framework* protects workers." },
+      { "phrase": "within the framework", "example": "We must work *within the framework* of the budget." },
+      { "phrase": "provide a framework", "example": "The checklist *provides a framework* for the inspection." }
+    ],
+    "sentences": [
+      { "prompt": "We need a clear *outline* for the project.", "answer": "We need a clear *framework* for the project." },
+      { "prompt": "Django gives you a *basic structure* to build web apps.", "answer": "Django is a *framework* for building web apps." }
+    ]
+  },
+  {
+    "word": "divulge",
+    "meaning": "to reveal private or secret information",
+    "partners": [
+      { "phrase": "divulge a secret", "example": "She refused to *divulge the secret*." },
+      { "phrase": "divulge information", "example": "Employees must not *divulge information* to outsiders." },
+      { "phrase": "divulge details", "example": "He wouldn't *divulge* any *details* about the deal." }
+    ],
+    "sentences": [
+      { "prompt": "He wouldn't *reveal* the name of his source.", "answer": "He wouldn't *divulge* the name of his source." },
+      { "prompt": "Never *tell others* your password.", "answer": "Never *divulge* your password." }
+    ]
+  },
+  {
+    "word": "shatter",
+    "meaning": "to break suddenly into many pieces; to destroy",
+    "partners": [
+      { "phrase": "shatter into pieces", "example": "The glass *shattered into pieces*." },
+      { "phrase": "shatter a record", "example": "She *shattered the record* by ten seconds." },
+      { "phrase": "shatter someone's dreams", "example": "The injury *shattered his dreams* of going pro." }
+    ],
+    "sentences": [
+      { "prompt": "The window *broke into many pieces*.", "answer": "The window *shattered*." },
+      { "prompt": "The news *completely destroyed* her confidence.", "answer": "The news *shattered* her confidence." }
+    ]
+  },
+  {
+    "word": "courageous",
+    "meaning": "very brave",
+    "partners": [
+      { "phrase": "a courageous decision", "example": "Leaving the job was *a courageous decision*." },
+      { "phrase": "courageous act", "example": "Pulling the driver from the car was a *courageous act*." },
+      { "phrase": "courageous leader", "example": "Soldiers follow a *courageous leader*." }
+    ],
+    "sentences": [
+      { "prompt": "It was a *very brave* thing to do.", "answer": "It was a *courageous* thing to do." },
+      { "prompt": "The *brave* firefighter ran into the building.", "answer": "The *courageous* firefighter ran into the building." }
+    ]
+  },
+  {
+    "word": "cantankerous",
+    "meaning": "bad-tempered and always complaining",
+    "partners": [
+      { "phrase": "cantankerous old man", "example": "The *cantankerous old man* yelled at the kids." },
+      { "phrase": "cantankerous mood", "example": "He was in a *cantankerous mood* all day." },
+      { "phrase": "cantankerous neighbor", "example": "Our *cantankerous neighbor* complains about everything." }
+    ],
+    "sentences": [
+      { "prompt": "My *grumpy* uncle complains about everything.", "answer": "My *cantankerous* uncle complains about everything." },
+      { "prompt": "The old sergeant was *always grouchy and difficult*.", "answer": "The old sergeant was *cantankerous*." }
+    ]
+  },
+  {
+    "word": "serene",
+    "meaning": "calm and peaceful",
+    "partners": [
+      { "phrase": "serene setting", "example": "The cabin is in a *serene setting*." },
+      { "phrase": "serene smile", "example": "She gave a *serene smile*." },
+      { "phrase": "calm and serene", "example": "The lake was *calm and serene* at sunrise." }
+    ],
+    "sentences": [
+      { "prompt": "The morning by the river was *calm and peaceful*.", "answer": "The morning by the river was *serene*." },
+      { "prompt": "She stayed *calm* during the crisis.", "answer": "She stayed *serene* during the crisis." }
+    ]
+  },
+  {
+    "word": "lucid",
+    "meaning": "clear and easy to understand; able to think clearly",
+    "partners": [
+      { "phrase": "lucid explanation", "example": "She gave a *lucid explanation* of the problem." },
+      { "phrase": "lucid moment", "example": "The patient had a *lucid moment*." },
+      { "phrase": "clear and lucid", "example": "His writing is *clear and lucid*." }
+    ],
+    "sentences": [
+      { "prompt": "Her instructions were *clear and easy to follow*.", "answer": "Her instructions were *lucid*." },
+      { "prompt": "After the fever broke, he was *thinking clearly* again.", "answer": "After the fever broke, he was *lucid* again." }
+    ]
+  },
+  {
+    "word": "emulate",
+    "meaning": "to copy someone you admire in order to be like them",
+    "partners": [
+      { "phrase": "emulate success", "example": "Other teams try to *emulate* their *success*." },
+      { "phrase": "emulate a role model", "example": "Young soldiers *emulate* their *role models*." },
+      { "phrase": "seek to emulate", "example": "Many leaders *seek to emulate* her style." }
+    ],
+    "sentences": [
+      { "prompt": "I want to *copy* my mentor's work ethic.", "answer": "I want to *emulate* my mentor's work ethic." },
+      { "prompt": "Young players try to *be like* their heroes.", "answer": "Young players try to *emulate* their heroes." }
+    ]
+  },
+  {
+    "word": "burdensome",
+    "meaning": "difficult and causing a lot of worry or work",
+    "partners": [
+      { "phrase": "burdensome task", "example": "Paperwork is a *burdensome task*." },
+      { "phrase": "burdensome regulations", "example": "Small businesses struggle with *burdensome regulations*." },
+      { "phrase": "financially burdensome", "example": "Moving was *financially burdensome*." }
+    ],
+    "sentences": [
+      { "prompt": "The new reporting rules are *heavy and hard to deal with*.", "answer": "The new reporting rules are *burdensome*." },
+      { "prompt": "Caring for three kids alone was *difficult and tiring*.", "answer": "Caring for three kids alone was *burdensome*." }
+    ]
+  },
+  {
+    "word": "abrogate",
+    "meaning": "to officially cancel a law or agreement (formal)",
+    "partners": [
+      { "phrase": "abrogate a treaty", "example": "The country decided to *abrogate the treaty*." },
+      { "phrase": "abrogate an agreement", "example": "They *abrogated the agreement* without warning." },
+      { "phrase": "abrogate responsibility", "example": "Leaders cannot *abrogate* their *responsibility*." }
+    ],
+    "sentences": [
+      { "prompt": "The government *officially cancelled* the old law.", "answer": "The government *abrogated* the old law." },
+      { "prompt": "They *ended officially* the trade deal.", "answer": "They *abrogated* the trade deal." }
+    ]
+  },
+  {
+    "word": "acrimonious",
+    "meaning": "angry and bitter",
+    "partners": [
+      { "phrase": "acrimonious divorce", "example": "They went through an *acrimonious divorce*." },
+      { "phrase": "acrimonious debate", "example": "The meeting turned into an *acrimonious debate*." },
+      { "phrase": "acrimonious dispute", "example": "The *acrimonious dispute* lasted for years." }
+    ],
+    "sentences": [
+      { "prompt": "The argument became *bitter and angry*.", "answer": "The argument became *acrimonious*." },
+      { "prompt": "They had a *nasty, bitter* breakup.", "answer": "They had an *acrimonious* breakup." }
+    ]
+  },
+  {
+    "word": "altruistic",
+    "meaning": "caring about others more than yourself; selfless",
+    "partners": [
+      { "phrase": "altruistic act", "example": "Donating a kidney is an *altruistic act*." },
+      { "phrase": "altruistic motives", "example": "Her *altruistic motives* inspired everyone." },
+      { "phrase": "purely altruistic", "example": "His help was *purely altruistic*." }
+    ],
+    "sentences": [
+      { "prompt": "Volunteering every weekend is a *selfless* thing to do.", "answer": "Volunteering every weekend is an *altruistic* thing to do." },
+      { "prompt": "She helped *without expecting anything back*.", "answer": "She was *altruistic*." }
+    ]
+  },
+  {
+    "word": "ambivalent",
+    "meaning": "having mixed feelings about something",
+    "partners": [
+      { "phrase": "ambivalent about", "example": "I'm *ambivalent about* moving to a new city." },
+      { "phrase": "ambivalent feelings", "example": "She has *ambivalent feelings* toward her old job." },
+      { "phrase": "deeply ambivalent", "example": "Voters are *deeply ambivalent* about the plan." }
+    ],
+    "sentences": [
+      { "prompt": "I have *mixed feelings* about the job offer.", "answer": "I'm *ambivalent* about the job offer." },
+      { "prompt": "He *can't decide if he likes* the new schedule.", "answer": "He is *ambivalent* about the new schedule." }
+    ]
+  },
+  {
+    "word": "anachronistic",
+    "meaning": "belonging to a different time period; outdated",
+    "partners": [
+      { "phrase": "anachronistic rule", "example": "Some military rules seem *anachronistic*." },
+      { "phrase": "seem anachronistic", "example": "Fax machines *seem anachronistic* today." },
+      { "phrase": "anachronistic detail", "example": "The movie had an *anachronistic detail*: a smartphone in 1950." }
+    ],
+    "sentences": [
+      { "prompt": "Using paper maps feels *out of date* now.", "answer": "Using paper maps feels *anachronistic* now." },
+      { "prompt": "A wristwatch in the Roman movie was *from the wrong time period*.", "answer": "A wristwatch in the Roman movie was *anachronistic*." }
+    ]
+  },
+  {
+    "word": "benevolent",
+    "meaning": "kind and generous",
+    "partners": [
+      { "phrase": "benevolent leader", "example": "The village had a *benevolent leader*." },
+      { "phrase": "benevolent smile", "example": "He gave a *benevolent smile*." },
+      { "phrase": "benevolent fund", "example": "The *benevolent fund* helps families in need." }
+    ],
+    "sentences": [
+      { "prompt": "Our *kind and generous* boss gave everyone a bonus.", "answer": "Our *benevolent* boss gave everyone a bonus." },
+      { "prompt": "She was a *caring, generous* teacher.", "answer": "She was a *benevolent* teacher." }
+    ]
+  },
+  {
+    "word": "capricious",
+    "meaning": "changing mood or behavior suddenly and without reason",
+    "partners": [
+      { "phrase": "capricious weather", "example": "Iowa has *capricious weather* in spring." },
+      { "phrase": "capricious boss", "example": "Working for a *capricious boss* is stressful." },
+      { "phrase": "capricious decision", "example": "It was a *capricious decision*." }
+    ],
+    "sentences": [
+      { "prompt": "The weather here is *unpredictable and changes fast*.", "answer": "The weather here is *capricious*." },
+      { "prompt": "His *sudden, random* decisions confused everyone.", "answer": "His *capricious* decisions confused everyone." }
+    ]
+  },
+  {
+    "word": "cognizant",
+    "meaning": "aware of something (formal)",
+    "partners": [
+      { "phrase": "cognizant of", "example": "Leaders must be *cognizant of* their soldiers' needs." },
+      { "phrase": "fully cognizant", "example": "She was *fully cognizant* of the risks." },
+      { "phrase": "remain cognizant", "example": "*Remain cognizant* of security rules." }
+    ],
+    "sentences": [
+      { "prompt": "We are *aware of* the problem.", "answer": "We are *cognizant of* the problem." },
+      { "prompt": "He was *well informed about* the risks.", "answer": "He was *cognizant of* the risks." }
+    ]
+  },
+  {
+    "word": "conundrum",
+    "meaning": "a confusing and difficult problem",
+    "partners": [
+      { "phrase": "a real conundrum", "example": "Choosing a school is *a real conundrum*." },
+      { "phrase": "face a conundrum", "example": "We *face a conundrum*: speed or quality?" },
+      { "phrase": "solve a conundrum", "example": "She finally *solved the conundrum*." }
+    ],
+    "sentences": [
+      { "prompt": "Finding a sitter on short notice is a *difficult problem*.", "answer": "Finding a sitter on short notice is a *conundrum*." },
+      { "prompt": "That's a *tricky puzzle* with no easy answer.", "answer": "That's a *conundrum* with no easy answer." }
+    ]
+  },
+  {
+    "word": "copious",
+    "meaning": "very large in amount",
+    "partners": [
+      { "phrase": "copious notes", "example": "She took *copious notes* in class." },
+      { "phrase": "copious amounts", "example": "Drink *copious amounts* of water in the heat." },
+      { "phrase": "copious praise", "example": "The team received *copious praise*." }
+    ],
+    "sentences": [
+      { "prompt": "He took *a lot of* notes during the briefing.", "answer": "He took *copious* notes during the briefing." },
+      { "prompt": "There was *a huge amount of* food at the party.", "answer": "There was *copious* food at the party." }
+    ]
+  },
+  {
+    "word": "debilitate",
+    "meaning": "to make someone or something very weak",
+    "partners": [
+      { "phrase": "debilitating illness", "example": "She suffers from a *debilitating illness*." },
+      { "phrase": "debilitating pain", "example": "He has *debilitating pain* in his back." },
+      { "phrase": "severely debilitate", "example": "The war *severely debilitated* the economy." }
+    ],
+    "sentences": [
+      { "prompt": "The flu *made* him *very weak* for a week.", "answer": "The flu *debilitated* him for a week." },
+      { "prompt": "The injury was *seriously weakening*.", "answer": "The injury was *debilitating*." }
+    ]
+  },
+  {
+    "word": "deleterious",
+    "meaning": "harmful (formal)",
+    "partners": [
+      { "phrase": "deleterious effect", "example": "Smoking has a *deleterious effect* on health." },
+      { "phrase": "deleterious to", "example": "Poor sleep is *deleterious to* memory." },
+      { "phrase": "potentially deleterious", "example": "The chemical is *potentially deleterious*." }
+    ],
+    "sentences": [
+      { "prompt": "Stress has a *harmful* effect on your body.", "answer": "Stress has a *deleterious* effect on your body." },
+      { "prompt": "Too much sugar is *bad for* your teeth.", "answer": "Too much sugar is *deleterious to* your teeth." }
+    ]
+  },
+  {
+    "word": "demure",
+    "meaning": "shy, quiet, and modest",
+    "partners": [
+      { "phrase": "demure smile", "example": "She gave a *demure smile*." },
+      { "phrase": "demure manner", "example": "Her *demure manner* hid a strong will." },
+      { "phrase": "quiet and demure", "example": "She was *quiet and demure* at the party." }
+    ],
+    "sentences": [
+      { "prompt": "She is *shy and quiet* around strangers.", "answer": "She is *demure* around strangers." },
+      { "prompt": "He wore a *simple, modest* suit.", "answer": "He wore a *demure* suit." }
+    ]
+  },
+  {
+    "word": "dichotomy",
+    "meaning": "a division or contrast between two things that are opposite",
+    "partners": [
+      { "phrase": "false dichotomy", "example": "'Work or family' is often a *false dichotomy*." },
+      { "phrase": "dichotomy between", "example": "There's a *dichotomy between* what he says and what he does." },
+      { "phrase": "clear dichotomy", "example": "The data shows a *clear dichotomy*." }
+    ],
+    "sentences": [
+      { "prompt": "There's a *big contrast between* theory and practice.", "answer": "There's a *dichotomy between* theory and practice." },
+      { "prompt": "The split between rich and poor is a *division into two opposite groups*.", "answer": "The split between rich and poor is a *dichotomy*." }
+    ]
+  },
+  {
+    "word": "disparity",
+    "meaning": "a big difference, often unfair",
+    "partners": [
+      { "phrase": "income disparity", "example": "*Income disparity* is growing." },
+      { "phrase": "wide disparity", "example": "There is a *wide disparity* in pay." },
+      { "phrase": "disparity between", "example": "The *disparity between* the two schools is clear." }
+    ],
+    "sentences": [
+      { "prompt": "There's a *big difference* in salaries between the two jobs.", "answer": "There's a *disparity* in salaries between the two jobs." },
+      { "prompt": "The *unfair gap* between the teams was obvious.", "answer": "The *disparity* between the teams was obvious." }
+    ]
+  },
+  {
+    "word": "eclectic",
+    "meaning": "made up of many different styles or sources",
+    "partners": [
+      { "phrase": "eclectic mix", "example": "The restaurant serves an *eclectic mix* of food." },
+      { "phrase": "eclectic taste", "example": "He has *eclectic taste* in music." },
+      { "phrase": "eclectic collection", "example": "She has an *eclectic collection* of books." }
+    ],
+    "sentences": [
+      { "prompt": "My playlist has a *mix of many different* styles.", "answer": "My playlist is *eclectic*." },
+      { "prompt": "The room was decorated in a *varied, mixed* style.", "answer": "The room was decorated in an *eclectic* style." }
+    ]
+  },
+  {
+    "word": "ephemeral",
+    "meaning": "lasting a very short time",
+    "partners": [
+      { "phrase": "ephemeral beauty", "example": "Cherry blossoms have an *ephemeral beauty*." },
+      { "phrase": "ephemeral nature", "example": "The *ephemeral nature* of fame." },
+      { "phrase": "ephemeral trend", "example": "Most social media trends are *ephemeral*." }
+    ],
+    "sentences": [
+      { "prompt": "Fame on the internet is *very short-lived*.", "answer": "Fame on the internet is *ephemeral*." },
+      { "prompt": "The rainbow was *gone in a moment*.", "answer": "The rainbow was *ephemeral*." }
+    ]
+  },
+  {
+    "word": "equanimity",
+    "meaning": "calmness, especially in a difficult situation",
+    "partners": [
+      { "phrase": "with equanimity", "example": "She accepted the bad news *with equanimity*." },
+      { "phrase": "maintain equanimity", "example": "Leaders must *maintain equanimity* under pressure." },
+      { "phrase": "sense of equanimity", "example": "Meditation gives me a *sense of equanimity*." }
+    ],
+    "sentences": [
+      { "prompt": "He took the criticism *calmly and without getting upset*.", "answer": "He took the criticism *with equanimity*." },
+      { "prompt": "She kept her *calm* during the emergency.", "answer": "She kept her *equanimity* during the emergency." }
+    ]
+  },
+  {
+    "word": "incessant",
+    "meaning": "never stopping, continuing in an annoying way",
+    "partners": [
+      { "phrase": "incessant noise", "example": "The *incessant noise* kept me awake." },
+      { "phrase": "incessant rain", "example": "*Incessant rain* flooded the roads." },
+      { "phrase": "incessant complaints", "example": "I'm tired of his *incessant complaints*." }
+    ],
+    "sentences": [
+      { "prompt": "The dog's *nonstop* barking drove us crazy.", "answer": "The dog's *incessant* barking drove us crazy." },
+      { "prompt": "The phone calls were *constant and never-ending*.", "answer": "The phone calls were *incessant*." }
+    ]
+  },
+  {
+    "word": "incongruous",
+    "meaning": "strange because it does not fit the situation",
+    "partners": [
+      { "phrase": "seem incongruous", "example": "His suit *seemed incongruous* at the beach." },
+      { "phrase": "incongruous with", "example": "The modern building is *incongruous with* the old town." },
+      { "phrase": "strangely incongruous", "example": "The music was *strangely incongruous* with the sad scene." }
+    ],
+    "sentences": [
+      { "prompt": "His jokes felt *out of place* at the funeral.", "answer": "His jokes felt *incongruous* at the funeral." },
+      { "prompt": "The bright pink door *didn't fit* the old house.", "answer": "The bright pink door was *incongruous* with the old house." }
+    ]
+  },
+  {
+    "word": "intractable",
+    "meaning": "very hard to control or solve",
+    "partners": [
+      { "phrase": "intractable problem", "example": "Homelessness is an *intractable problem*." },
+      { "phrase": "intractable conflict", "example": "The *intractable conflict* has lasted decades." },
+      { "phrase": "intractable pain", "example": "She suffers from *intractable pain*." }
+    ],
+    "sentences": [
+      { "prompt": "The bug is *very hard to fix*.", "answer": "The bug is *intractable*." },
+      { "prompt": "The child was *impossible to control* today.", "answer": "The child was *intractable* today." }
+    ]
+  },
+  {
+    "word": "juxtapose",
+    "meaning": "to place things side by side to compare or contrast them",
+    "partners": [
+      { "phrase": "juxtapose with", "example": "The photo *juxtaposes* old buildings *with* new ones." },
+      { "phrase": "juxtaposed against", "example": "Bright colors were *juxtaposed against* a dark background." },
+      { "phrase": "the juxtaposition of", "example": "*The juxtaposition of* rich and poor was striking." }
+    ],
+    "sentences": [
+      { "prompt": "The article *puts* the two plans *side by side*.", "answer": "The article *juxtaposes* the two plans." },
+      { "prompt": "The film *places* war scenes *next to* family scenes.", "answer": "The film *juxtaposes* war scenes with family scenes." }
+    ]
+  },
+  {
+    "word": "laconic",
+    "meaning": "using very few words",
+    "partners": [
+      { "phrase": "laconic reply", "example": "He gave a *laconic reply*: 'No.'" },
+      { "phrase": "laconic style", "example": "The general was known for his *laconic style*." },
+      { "phrase": "laconic humor", "example": "I like his dry, *laconic humor*." }
+    ],
+    "sentences": [
+      { "prompt": "His answers were *very short, just a few words*.", "answer": "His answers were *laconic*." },
+      { "prompt": "The *quiet, brief-speaking* sergeant rarely explained himself.", "answer": "The *laconic* sergeant rarely explained himself." }
+    ]
+  },
+  {
+    "word": "loquacious",
+    "meaning": "talking a lot",
+    "partners": [
+      { "phrase": "loquacious guest", "example": "The *loquacious guest* talked all night." },
+      { "phrase": "become loquacious", "example": "He *becomes loquacious* when he's nervous." },
+      { "phrase": "loquacious and friendly", "example": "Our tour guide was *loquacious and friendly*." }
+    ],
+    "sentences": [
+      { "prompt": "My neighbor is *very talkative*.", "answer": "My neighbor is *loquacious*." },
+      { "prompt": "The *chatty* barber told us his life story.", "answer": "The *loquacious* barber told us his life story." }
+    ]
+  },
+  {
+    "word": "prudent",
+    "meaning": "wise and careful, especially about the future",
+    "partners": [
+      { "phrase": "prudent decision", "example": "Saving money was a *prudent decision*." },
+      { "phrase": "it would be prudent", "example": "*It would be prudent* to check the weather first." },
+      { "phrase": "financially prudent", "example": "She is *financially prudent*." }
+    ],
+    "sentences": [
+      { "prompt": "It's *wise and careful* to have an emergency fund.", "answer": "It's *prudent* to have an emergency fund." },
+      { "prompt": "He made a *smart, careful* choice.", "answer": "He made a *prudent* choice." }
+    ]
+  },
+  {
+    "word": "impartial",
+    "meaning": "fair and not favoring one side",
+    "partners": [
+      { "phrase": "impartial judge", "example": "We need an *impartial judge*." },
+      { "phrase": "remain impartial", "example": "Referees must *remain impartial*." },
+      { "phrase": "impartial advice", "example": "She gave me *impartial advice*." }
+    ],
+    "sentences": [
+      { "prompt": "The investigator must be *fair and not take sides*.", "answer": "The investigator must be *impartial*." },
+      { "prompt": "We need an *unbiased* opinion.", "answer": "We need an *impartial* opinion." }
+    ]
+  },
+  {
+    "word": "meticulous",
+    "meaning": "extremely careful about details",
+    "partners": [
+      { "phrase": "meticulous attention", "example": "He pays *meticulous attention* to detail." },
+      { "phrase": "meticulous planning", "example": "The mission required *meticulous planning*." },
+      { "phrase": "meticulous records", "example": "She keeps *meticulous records*." }
+    ],
+    "sentences": [
+      { "prompt": "She is *extremely careful* with her work.", "answer": "She is *meticulous* with her work." },
+      { "prompt": "The *very detailed and careful* inspection found every problem.", "answer": "The *meticulous* inspection found every problem." }
+    ]
+  },
+  {
+    "word": "vivid",
+    "meaning": "very clear, bright, and full of detail",
+    "partners": [
+      { "phrase": "vivid memory", "example": "I have a *vivid memory* of my first day in the Army." },
+      { "phrase": "vivid imagination", "example": "Kids have *vivid imaginations*." },
+      { "phrase": "vivid colors", "example": "The painting uses *vivid colors*." }
+    ],
+    "sentences": [
+      { "prompt": "I have a *very clear* memory of that day.", "answer": "I have a *vivid* memory of that day." },
+      { "prompt": "She gave a *detailed, lively* description of the trip.", "answer": "She gave a *vivid* description of the trip." }
+    ]
+  },
+  {
+    "word": "reluctant",
+    "meaning": "not willing to do something",
+    "partners": [
+      { "phrase": "reluctant to", "example": "He was *reluctant to* ask for help." },
+      { "phrase": "reluctant agreement", "example": "She gave her *reluctant agreement*." },
+      { "phrase": "reluctant hero", "example": "He became a *reluctant hero*." }
+    ],
+    "sentences": [
+      { "prompt": "I was *not willing* to leave early.", "answer": "I was *reluctant* to leave early." },
+      { "prompt": "He *didn't really want to* speak in public.", "answer": "He was *reluctant* to speak in public." }
+    ]
+  },
+  {
+    "word": "profound",
+    "meaning": "very deep, strong, or meaningful",
+    "partners": [
+      { "phrase": "profound impact", "example": "The coach had a *profound impact* on my life." },
+      { "phrase": "profound change", "example": "The internet caused *profound change*." },
+      { "phrase": "profound question", "example": "That's a *profound question*." }
+    ],
+    "sentences": [
+      { "prompt": "The book had a *very deep* effect on me.", "answer": "The book had a *profound* effect on me." },
+      { "prompt": "She said something *very meaningful*.", "answer": "She said something *profound*." }
+    ]
+  },
+  {
+    "word": "concise",
+    "meaning": "short and clear",
+    "partners": [
+      { "phrase": "concise summary", "example": "Give a *concise summary* of the issue." },
+      { "phrase": "clear and concise", "example": "Keep your briefing *clear and concise*." },
+      { "phrase": "concise answer", "example": "He gave a *concise answer*." }
+    ],
+    "sentences": [
+      { "prompt": "Make your email *short and clear*.", "answer": "Make your email *concise*." },
+      { "prompt": "The report was *brief but complete*.", "answer": "The report was *concise*." }
+    ]
+  },
+  {
+    "word": "spontaneous",
+    "meaning": "done naturally, without planning",
+    "partners": [
+      { "phrase": "spontaneous decision", "example": "Going to the beach was a *spontaneous decision*." },
+      { "phrase": "spontaneous applause", "example": "The crowd broke into *spontaneous applause*." },
+      { "phrase": "spontaneous trip", "example": "We took a *spontaneous trip* to Chicago." }
+    ],
+    "sentences": [
+      { "prompt": "We took an *unplanned* road trip.", "answer": "We took a *spontaneous* road trip." },
+      { "prompt": "Her laughter was *natural and unplanned*.", "answer": "Her laughter was *spontaneous*." }
+    ]
+  },
+  {
+    "word": "inevitable",
+    "meaning": "certain to happen; cannot be avoided",
+    "partners": [
+      { "phrase": "inevitable result", "example": "Delays were the *inevitable result* of the storm." },
+      { "phrase": "seem inevitable", "example": "Change *seems inevitable*." },
+      { "phrase": "almost inevitable", "example": "Mistakes are *almost inevitable* when you learn." }
+    ],
+    "sentences": [
+      { "prompt": "Some mistakes are *impossible to avoid*.", "answer": "Some mistakes are *inevitable*." },
+      { "prompt": "Change is *certain to happen*.", "answer": "Change is *inevitable*." }
+    ]
+  },
+  {
+    "word": "subtle",
+    "meaning": "not obvious; small but important",
+    "partners": [
+      { "phrase": "subtle difference", "example": "There's a *subtle difference* between the two words." },
+      { "phrase": "subtle hint", "example": "She gave me a *subtle hint*." },
+      { "phrase": "subtle change", "example": "I noticed a *subtle change* in his tone." }
+    ],
+    "sentences": [
+      { "prompt": "There's a *small, hard-to-notice* difference.", "answer": "There's a *subtle* difference." },
+      { "prompt": "He gave a *quiet, not obvious* hint.", "answer": "He gave a *subtle* hint." }
+    ]
+  },
+  {
+    "word": "coherent",
+    "meaning": "logical and clear; making sense",
+    "partners": [
+      { "phrase": "coherent argument", "example": "She made a *coherent argument*." },
+      { "phrase": "coherent plan", "example": "We need a *coherent plan*." },
+      { "phrase": "barely coherent", "example": "After the long shift, he was *barely coherent*." }
+    ],
+    "sentences": [
+      { "prompt": "His explanation was *logical and clear*.", "answer": "His explanation was *coherent*." },
+      { "prompt": "We need a plan that *makes sense as a whole*.", "answer": "We need a *coherent* plan." }
+    ]
+  },
+  {
+    "word": "assertive",
+    "meaning": "confident and direct in saying what you want",
+    "partners": [
+      { "phrase": "be more assertive", "example": "You need to *be more assertive* in meetings." },
+      { "phrase": "assertive leader", "example": "She is an *assertive leader*." },
+      { "phrase": "assertive tone", "example": "He spoke in an *assertive tone*." }
+    ],
+    "sentences": [
+      { "prompt": "She is *confident and direct* when she speaks.", "answer": "She is *assertive* when she speaks." },
+      { "prompt": "You need to *speak up firmly* in negotiations.", "answer": "You need to be *assertive* in negotiations." }
+    ]
+  },
+  {
+    "word": "intricate",
+    "meaning": "very detailed and complicated",
+    "partners": [
+      { "phrase": "intricate design", "example": "The rug has an *intricate design*." },
+      { "phrase": "intricate details", "example": "Look at the *intricate details* of the carving." },
+      { "phrase": "intricate plan", "example": "They made an *intricate plan*." }
+    ],
+    "sentences": [
+      { "prompt": "The watch has a *very detailed and complicated* mechanism.", "answer": "The watch has an *intricate* mechanism." },
+      { "prompt": "The plot is *complex with many parts*.", "answer": "The plot is *intricate*." }
+    ]
+  },
+  {
+    "word": "accurate",
+    "meaning": "correct and exact",
+    "partners": [
+      { "phrase": "accurate information", "example": "We need *accurate information* before we decide." },
+      { "phrase": "highly accurate", "example": "The new scale is *highly accurate*." },
+      { "phrase": "accurate description", "example": "That's an *accurate description* of the problem." }
+    ],
+    "sentences": [
+      { "prompt": "Make sure the numbers are *correct and exact*.", "answer": "Make sure the numbers are *accurate*." },
+      { "prompt": "Her guess was *right on*.", "answer": "Her guess was *accurate*." }
+    ]
+  },
+  {
+    "word": "evade",
+    "meaning": "to avoid something or someone, often in a clever or dishonest way",
+    "partners": [
+      { "phrase": "evade the question", "example": "The politician *evaded the question*." },
+      { "phrase": "evade capture", "example": "The thief *evaded capture* for weeks." },
+      { "phrase": "evade taxes", "example": "It's illegal to *evade taxes*." }
+    ],
+    "sentences": [
+      { "prompt": "He *avoided answering* my question.", "answer": "He *evaded* my question." },
+      { "prompt": "The suspect *escaped from* the police.", "answer": "The suspect *evaded* the police." }
+    ]
+  },
+  {
+    "word": "exonerate",
+    "meaning": "to officially say someone is not guilty",
+    "partners": [
+      { "phrase": "exonerate from", "example": "The evidence *exonerated* him *from* all charges." },
+      { "phrase": "fully exonerated", "example": "She was *fully exonerated*." },
+      { "phrase": "DNA evidence exonerated", "example": "*DNA evidence exonerated* the prisoner." }
+    ],
+    "sentences": [
+      { "prompt": "The video *proved* him *not guilty*.", "answer": "The video *exonerated* him." },
+      { "prompt": "The report *cleared* the pilot *of blame*.", "answer": "The report *exonerated* the pilot." }
+    ]
+  },
+  {
+    "word": "explicate",
+    "meaning": "to explain something in detail (formal)",
+    "partners": [
+      { "phrase": "explicate a text", "example": "The professor *explicated the text* line by line." },
+      { "phrase": "explicate the meaning", "example": "Can you *explicate the meaning* of this poem?" },
+      { "phrase": "carefully explicate", "example": "She *carefully explicated* the theory." }
+    ],
+    "sentences": [
+      { "prompt": "The teacher *explained in detail* the poem.", "answer": "The teacher *explicated* the poem." },
+      { "prompt": "Let me *explain step by step* the process.", "answer": "Let me *explicate* the process." }
+    ]
+  },
+  {
+    "word": "fathom",
+    "meaning": "to understand something difficult",
+    "partners": [
+      { "phrase": "can't fathom", "example": "I *can't fathom* why he quit." },
+      { "phrase": "hard to fathom", "example": "It's *hard to fathom* how big space is." },
+      { "phrase": "fathom the depth", "example": "No one could *fathom the depth* of her grief." }
+    ],
+    "sentences": [
+      { "prompt": "I *can't understand* why she said that.", "answer": "I *can't fathom* why she said that." },
+      { "prompt": "It's *hard to understand* how fast technology changes.", "answer": "It's *hard to fathom* how fast technology changes." }
+    ]
+  },
+  {
+    "word": "flout",
+    "meaning": "to openly ignore a rule or law",
+    "partners": [
+      { "phrase": "flout the rules", "example": "He *flouted the rules* and got caught." },
+      { "phrase": "openly flout", "example": "Some drivers *openly flout* the speed limit." },
+      { "phrase": "flout the law", "example": "They *flouted the law* without shame." }
+    ],
+    "sentences": [
+      { "prompt": "He *openly ignored* the uniform policy.", "answer": "He *flouted* the uniform policy." },
+      { "prompt": "Some people *don't care about and break* the rules.", "answer": "Some people *flout* the rules." }
+    ]
+  },
+  {
+    "word": "foment",
+    "meaning": "to stir up trouble or violence",
+    "partners": [
+      { "phrase": "foment unrest", "example": "The group tried to *foment unrest*." },
+      { "phrase": "foment rebellion", "example": "Spies worked to *foment rebellion*." },
+      { "phrase": "foment discord", "example": "His comments *fomented discord* in the team." }
+    ],
+    "sentences": [
+      { "prompt": "He tried to *stir up* trouble in the office.", "answer": "He tried to *foment* trouble in the office." },
+      { "prompt": "The posts *caused and encouraged* anger online.", "answer": "The posts *fomented* anger online." }
+    ]
+  },
+  {
+    "word": "garner",
+    "meaning": "to gather or collect, such as support or attention",
+    "partners": [
+      { "phrase": "garner support", "example": "The plan *garnered support* from leaders." },
+      { "phrase": "garner attention", "example": "The video *garnered attention* online." },
+      { "phrase": "garner praise", "example": "Her work *garnered praise*." }
+    ],
+    "sentences": [
+      { "prompt": "The project *got a lot of* attention.", "answer": "The project *garnered* a lot of attention." },
+      { "prompt": "He *collected* votes from both sides.", "answer": "He *garnered* votes from both sides." }
+    ]
+  },
+  {
+    "word": "gauge",
+    "meaning": "to measure or estimate something",
+    "partners": [
+      { "phrase": "gauge interest", "example": "We sent a survey to *gauge interest*." },
+      { "phrase": "gauge the reaction", "example": "I tried to *gauge* his *reaction*." },
+      { "phrase": "difficult to gauge", "example": "Morale is *difficult to gauge*." }
+    ],
+    "sentences": [
+      { "prompt": "It's hard to *measure* how people feel.", "answer": "It's hard to *gauge* how people feel." },
+      { "prompt": "Let's *estimate* how long it will take.", "answer": "Let's *gauge* how long it will take." }
+    ]
+  },
+  {
+    "word": "generate",
+    "meaning": "to produce or create something",
+    "partners": [
+      { "phrase": "generate revenue", "example": "The app *generates revenue* from ads." },
+      { "phrase": "generate ideas", "example": "Brainstorming helps *generate ideas*." },
+      { "phrase": "generate interest", "example": "The event *generated interest* in the program." }
+    ],
+    "sentences": [
+      { "prompt": "The solar panels *produce* electricity.", "answer": "The solar panels *generate* electricity." },
+      { "prompt": "The meeting *created* some good ideas.", "answer": "The meeting *generated* some good ideas." }
+    ]
+  },
+  {
+    "word": "hamper",
+    "meaning": "to slow down or make something difficult",
+    "partners": [
+      { "phrase": "hamper progress", "example": "Bad weather *hampered progress*." },
+      { "phrase": "hamper efforts", "example": "The lack of funds *hampered* our *efforts*." },
+      { "phrase": "severely hampered", "example": "The rescue was *severely hampered* by snow." }
+    ],
+    "sentences": [
+      { "prompt": "The snow *slowed down* the rescue.", "answer": "The snow *hampered* the rescue." },
+      { "prompt": "Missing data *made* our work *harder*.", "answer": "Missing data *hampered* our work." }
+    ]
+  },
+  {
+    "word": "harmonize",
+    "meaning": "to make things fit together or agree",
+    "partners": [
+      { "phrase": "harmonize with", "example": "The colors *harmonize with* the room." },
+      { "phrase": "harmonize rules", "example": "The states agreed to *harmonize rules*." },
+      { "phrase": "harmonize efforts", "example": "We need to *harmonize efforts* across sections." }
+    ],
+    "sentences": [
+      { "prompt": "We need to *make* the two systems *work together*.", "answer": "We need to *harmonize* the two systems." },
+      { "prompt": "Their voices *blended nicely*.", "answer": "Their voices *harmonized*." }
+    ]
+  },
+  {
+    "word": "versatile",
+    "meaning": "able to do many different things well",
+    "partners": [
+      { "phrase": "versatile player", "example": "He's a *versatile player* who can play any position." },
+      { "phrase": "versatile tool", "example": "A pocketknife is a *versatile tool*." },
+      { "phrase": "highly versatile", "example": "Python is a *highly versatile* language." }
+    ],
+    "sentences": [
+      { "prompt": "She is *good at many different things*.", "answer": "She is *versatile*." },
+      { "prompt": "This jacket is *useful in many situations*.", "answer": "This jacket is *versatile*." }
+    ]
+  },
+  {
+    "word": "resilient",
+    "meaning": "able to recover quickly from difficulty",
+    "partners": [
+      { "phrase": "remarkably resilient", "example": "Kids are *remarkably resilient*." },
+      { "phrase": "resilient to", "example": "The system is *resilient to* power outages." },
+      { "phrase": "resilient economy", "example": "A *resilient economy* recovers fast." }
+    ],
+    "sentences": [
+      { "prompt": "Soldiers must be *able to bounce back* from hardship.", "answer": "Soldiers must be *resilient*." },
+      { "prompt": "The town *recovered quickly* after the flood.", "answer": "The town proved *resilient* after the flood." }
+    ]
+  },
+  {
+    "word": "alleviate",
+    "meaning": "to make pain or a problem less severe",
+    "partners": [
+      { "phrase": "alleviate pain", "example": "Ice can *alleviate pain*." },
+      { "phrase": "alleviate stress", "example": "Exercise helps *alleviate stress*." },
+      { "phrase": "alleviate concerns", "example": "The briefing *alleviated* their *concerns*." }
+    ],
+    "sentences": [
+      { "prompt": "This medicine will *reduce* the pain.", "answer": "This medicine will *alleviate* the pain." },
+      { "prompt": "Hiring more staff will *ease* the workload.", "answer": "Hiring more staff will *alleviate* the workload." }
+    ]
+  },
+  {
+    "word": "authentic",
+    "meaning": "real and genuine; not fake",
+    "partners": [
+      { "phrase": "authentic food", "example": "This place serves *authentic* Mexican *food*." },
+      { "phrase": "authentic leader", "example": "People trust an *authentic leader*." },
+      { "phrase": "authentic document", "example": "Experts confirmed it was an *authentic document*." }
+    ],
+    "sentences": [
+      { "prompt": "This is a *real, original* painting.", "answer": "This is an *authentic* painting." },
+      { "prompt": "Just be *your true self* in the interview.", "answer": "Just be *authentic* in the interview." }
+    ]
+  },
+  {
+    "word": "complacent",
+    "meaning": "too satisfied, so you stop trying or stop being careful",
+    "partners": [
+      { "phrase": "become complacent", "example": "Don't *become complacent* after one win." },
+      { "phrase": "complacent about", "example": "We can't be *complacent about* security." },
+      { "phrase": "dangerously complacent", "example": "The team grew *dangerously complacent*." }
+    ],
+    "sentences": [
+      { "prompt": "After the promotion, he got *too relaxed and stopped trying*.", "answer": "After the promotion, he got *complacent*." },
+      { "prompt": "Don't be *overconfident* about safety.", "answer": "Don't be *complacent* about safety." }
+    ]
+  },
+  {
+    "word": "discreet",
+    "meaning": "careful not to attract attention or reveal private things",
+    "partners": [
+      { "phrase": "be discreet", "example": "Please *be discreet* about her situation." },
+      { "phrase": "discreet inquiry", "example": "He made a *discreet inquiry* about the job." },
+      { "phrase": "discreet distance", "example": "The guards kept a *discreet distance*." }
+    ],
+    "sentences": [
+      { "prompt": "Please be *careful and keep it private*.", "answer": "Please be *discreet*." },
+      { "prompt": "She gave a *quiet, careful* signal.", "answer": "She gave a *discreet* signal." }
+    ]
+  },
+  {
+    "word": "fortuitous",
+    "meaning": "happening by lucky chance",
+    "partners": [
+      { "phrase": "fortuitous meeting", "example": "Our *fortuitous meeting* led to a job." },
+      { "phrase": "fortuitous timing", "example": "The rain stopped with *fortuitous timing*." },
+      { "phrase": "purely fortuitous", "example": "The discovery was *purely fortuitous*." }
+    ],
+    "sentences": [
+      { "prompt": "Meeting her at the airport was a *lucky accident*.", "answer": "Meeting her at the airport was *fortuitous*." },
+      { "prompt": "The timing was *lucky*.", "answer": "The timing was *fortuitous*." }
+    ]
+  },
+  {
+    "word": "innovative",
+    "meaning": "new and creative",
+    "partners": [
+      { "phrase": "innovative approach", "example": "She took an *innovative approach* to training." },
+      { "phrase": "innovative solution", "example": "The team found an *innovative solution*." },
+      { "phrase": "highly innovative", "example": "The company is *highly innovative*." }
+    ],
+    "sentences": [
+      { "prompt": "He had a *new and creative* idea.", "answer": "He had an *innovative* idea." },
+      { "prompt": "The app uses a *fresh, original* design.", "answer": "The app uses an *innovative* design." }
+    ]
+  },
+  {
+    "word": "magnanimous",
+    "meaning": "generous and forgiving, especially toward a rival",
+    "partners": [
+      { "phrase": "magnanimous gesture", "example": "Shaking hands after the loss was a *magnanimous gesture*." },
+      { "phrase": "magnanimous in victory", "example": "Be *magnanimous in victory*." },
+      { "phrase": "magnanimous offer", "example": "He made a *magnanimous offer* to help." }
+    ],
+    "sentences": [
+      { "prompt": "The winner was *kind and generous* to the loser.", "answer": "The winner was *magnanimous* to the loser." },
+      { "prompt": "Forgiving him was a *generous, big-hearted* act.", "answer": "Forgiving him was a *magnanimous* act." }
+    ]
+  },
+  {
+    "word": "nuanced",
+    "meaning": "showing small but important differences; not simple",
+    "partners": [
+      { "phrase": "nuanced view", "example": "She has a *nuanced view* of the issue." },
+      { "phrase": "nuanced understanding", "example": "He has a *nuanced understanding* of the culture." },
+      { "phrase": "more nuanced", "example": "The real answer is *more nuanced*." }
+    ],
+    "sentences": [
+      { "prompt": "The issue is *more complex than it seems*.", "answer": "The issue is *nuanced*." },
+      { "prompt": "She gave a *careful, detailed* answer.", "answer": "She gave a *nuanced* answer." }
+    ]
+  },
+  {
+    "word": "obstinate",
+    "meaning": "stubborn; refusing to change your mind",
+    "partners": [
+      { "phrase": "obstinate refusal", "example": "His *obstinate refusal* delayed the project." },
+      { "phrase": "obstinate child", "example": "The *obstinate child* refused to eat." },
+      { "phrase": "remain obstinate", "example": "She *remained obstinate* despite the facts." }
+    ],
+    "sentences": [
+      { "prompt": "He is *very stubborn* and never listens.", "answer": "He is *obstinate* and never listens." },
+      { "prompt": "The mule was *stubborn* and wouldn't move.", "answer": "The mule was *obstinate* and wouldn't move." }
+    ]
+  },
+  {
+    "word": "perceptive",
+    "meaning": "quick to notice and understand things",
+    "partners": [
+      { "phrase": "perceptive comment", "example": "That was a *perceptive comment*." },
+      { "phrase": "perceptive observer", "example": "She is a *perceptive observer* of people." },
+      { "phrase": "highly perceptive", "example": "Good NCOs are *highly perceptive*." }
+    ],
+    "sentences": [
+      { "prompt": "She is *good at noticing* things others miss.", "answer": "She is *perceptive*." },
+      { "prompt": "He made a *sharp, insightful* point.", "answer": "He made a *perceptive* point." }
+    ]
+  },
+  {
+    "word": "sporadic",
+    "meaning": "happening only sometimes, not regularly",
+    "partners": [
+      { "phrase": "sporadic fighting", "example": "There was *sporadic fighting* in the area." },
+      { "phrase": "sporadic rain", "example": "*Sporadic rain* is expected today." },
+      { "phrase": "sporadic attempts", "example": "He made *sporadic attempts* to exercise." }
+    ],
+    "sentences": [
+      { "prompt": "We had *occasional, irregular* power outages.", "answer": "We had *sporadic* power outages." },
+      { "prompt": "His visits are *once in a while*.", "answer": "His visits are *sporadic*." }
+    ]
+  },
+  {
+    "word": "tenacious",
+    "meaning": "refusing to give up; determined",
+    "partners": [
+      { "phrase": "tenacious defender", "example": "He is a *tenacious defender* on the field." },
+      { "phrase": "tenacious spirit", "example": "Her *tenacious spirit* got her through." },
+      { "phrase": "tenacious grip", "example": "He kept a *tenacious grip* on the rope." }
+    ],
+    "sentences": [
+      { "prompt": "She is *determined and never gives up*.", "answer": "She is *tenacious*." },
+      { "prompt": "The *persistent* reporter finally got the story.", "answer": "The *tenacious* reporter finally got the story." }
+    ]
+  },
+  {
+    "word": "ubiquitous",
+    "meaning": "found everywhere",
+    "partners": [
+      { "phrase": "ubiquitous presence", "example": "Smartphones have a *ubiquitous presence*." },
+      { "phrase": "become ubiquitous", "example": "AI has *become ubiquitous*." },
+      { "phrase": "ubiquitous coffee shops", "example": "There are *ubiquitous coffee shops* downtown." }
+    ],
+    "sentences": [
+      { "prompt": "Phones are *everywhere* these days.", "answer": "Phones are *ubiquitous* these days." },
+      { "prompt": "Wi-Fi is now *found in every place*.", "answer": "Wi-Fi is now *ubiquitous*." }
+    ]
+  },
+  {
+    "word": "adept",
+    "meaning": "very skilled at something",
+    "partners": [
+      { "phrase": "adept at", "example": "She is *adept at* solving problems." },
+      { "phrase": "highly adept", "example": "He is *highly adept* with computers." },
+      { "phrase": "adept in", "example": "She is *adept in* three languages." }
+    ],
+    "sentences": [
+      { "prompt": "He is *very skilled at* fixing cars.", "answer": "He is *adept at* fixing cars." },
+      { "prompt": "She's *really good at* handling stress.", "answer": "She's *adept at* handling stress." }
+    ]
+  },
+  {
+    "word": "diffident",
+    "meaning": "shy and not confident",
+    "partners": [
+      { "phrase": "diffident manner", "example": "His *diffident manner* hid his talent." },
+      { "phrase": "diffident about", "example": "She was *diffident about* her abilities." },
+      { "phrase": "shy and diffident", "example": "He was *shy and diffident* as a new soldier." }
+    ],
+    "sentences": [
+      { "prompt": "He is *shy and unsure of himself*.", "answer": "He is *diffident*." },
+      { "prompt": "She spoke in a *quiet, unconfident* voice.", "answer": "She spoke in a *diffident* voice." }
+    ]
+  },
+  {
+    "word": "skeptical",
+    "meaning": "doubting that something is true",
+    "partners": [
+      { "phrase": "skeptical of", "example": "I'm *skeptical of* the new diet." },
+      { "phrase": "remain skeptical", "example": "Experts *remain skeptical*." },
+      { "phrase": "skeptical look", "example": "She gave me a *skeptical look*." }
+    ],
+    "sentences": [
+      { "prompt": "I'm *not sure I believe* his story.", "answer": "I'm *skeptical of* his story." },
+      { "prompt": "Many people *doubt* the plan will work.", "answer": "Many people are *skeptical* the plan will work." }
+    ]
+  },
+  {
+    "word": "nebulous",
+    "meaning": "unclear and not well defined",
+    "partners": [
+      { "phrase": "nebulous concept", "example": "'Success' is a *nebulous concept*." },
+      { "phrase": "nebulous plan", "example": "His plan is still *nebulous*." },
+      { "phrase": "rather nebulous", "example": "The goals are *rather nebulous*." }
+    ],
+    "sentences": [
+      { "prompt": "The project goals are *vague and unclear*.", "answer": "The project goals are *nebulous*." },
+      { "prompt": "He had a *fuzzy* idea of what to do.", "answer": "He had a *nebulous* idea of what to do." }
+    ]
+  },
+  {
+    "word": "mundane",
+    "meaning": "ordinary and boring",
+    "partners": [
+      { "phrase": "mundane tasks", "example": "Automate *mundane tasks* to save time." },
+      { "phrase": "mundane life", "example": "He wanted to escape his *mundane life*." },
+      { "phrase": "rather mundane", "example": "The job is *rather mundane*." }
+    ],
+    "sentences": [
+      { "prompt": "Filing paperwork is *boring and ordinary*.", "answer": "Filing paperwork is *mundane*." },
+      { "prompt": "We talked about *everyday, ordinary* things.", "answer": "We talked about *mundane* things." }
+    ]
+  },
+  {
+    "word": "obsolete",
+    "meaning": "no longer used because something newer exists",
+    "partners": [
+      { "phrase": "become obsolete", "example": "Old phones quickly *become obsolete*." },
+      { "phrase": "obsolete technology", "example": "The office still uses *obsolete technology*." },
+      { "phrase": "render obsolete", "example": "Email *rendered* fax machines *obsolete*." }
+    ],
+    "sentences": [
+      { "prompt": "This software is *out of date and no longer used*.", "answer": "This software is *obsolete*." },
+      { "prompt": "DVDs are *outdated* now.", "answer": "DVDs are *obsolete* now." }
+    ]
+  },
+  {
+    "word": "benign",
+    "meaning": "harmless; gentle and kind",
+    "partners": [
+      { "phrase": "benign tumor", "example": "The doctor said it was a *benign tumor*." },
+      { "phrase": "relatively benign", "example": "The side effects are *relatively benign*." },
+      { "phrase": "benign smile", "example": "He gave a *benign smile*." }
+    ],
+    "sentences": [
+      { "prompt": "The test showed the lump was *harmless*.", "answer": "The test showed the lump was *benign*." },
+      { "prompt": "His comment was *harmless and kind*.", "answer": "His comment was *benign*." }
+    ]
+  },
+  {
+    "word": "persevere",
+    "meaning": "to keep trying despite difficulties",
+    "partners": [
+      { "phrase": "persevere through", "example": "She *persevered through* many setbacks." },
+      { "phrase": "persevere with", "example": "*Persevere with* your English practice." },
+      { "phrase": "continue to persevere", "example": "Despite the pain, he *continued to persevere*." }
+    ],
+    "sentences": [
+      { "prompt": "You have to *keep trying* even when it's hard.", "answer": "You have to *persevere* even when it's hard." },
+      { "prompt": "He *kept going* until he finished the degree.", "answer": "He *persevered* until he finished the degree." }
+    ]
+  },
+  {
+    "word": "conducive",
+    "meaning": "making something easy or likely to happen",
+    "partners": [
+      { "phrase": "conducive to", "example": "A quiet room is *conducive to* studying." },
+      { "phrase": "conducive environment", "example": "Create a *conducive environment* for learning." },
+      { "phrase": "not conducive", "example": "Noise is *not conducive* to sleep." }
+    ],
+    "sentences": [
+      { "prompt": "This weather is *good for* outdoor training.", "answer": "This weather is *conducive to* outdoor training." },
+      { "prompt": "A calm office *helps* productivity.", "answer": "A calm office is *conducive to* productivity." }
+    ]
+  },
+  {
+    "word": "superfluous",
+    "meaning": "more than is needed; unnecessary",
+    "partners": [
+      { "phrase": "superfluous details", "example": "Remove *superfluous details* from your slides." },
+      { "phrase": "superfluous words", "example": "Cut *superfluous words* from the email." },
+      { "phrase": "entirely superfluous", "example": "His comment was *entirely superfluous*." }
+    ],
+    "sentences": [
+      { "prompt": "The extra paragraph is *not needed*.", "answer": "The extra paragraph is *superfluous*." },
+      { "prompt": "Cut all the *unnecessary* words.", "answer": "Cut all the *superfluous* words." }
+    ]
+  },
+  {
+    "word": "gregarious",
+    "meaning": "enjoying being with other people; sociable",
+    "partners": [
+      { "phrase": "gregarious personality", "example": "Her *gregarious personality* makes her popular." },
+      { "phrase": "outgoing and gregarious", "example": "He is *outgoing and gregarious*." },
+      { "phrase": "gregarious animals", "example": "Wolves are *gregarious animals*." }
+    ],
+    "sentences": [
+      { "prompt": "She is *very social and loves people*.", "answer": "She is *gregarious*." },
+      { "prompt": "He is a *friendly, outgoing* guy.", "answer": "He is a *gregarious* guy." }
+    ]
+  },
+  {
+    "word": "compelling",
+    "meaning": "very interesting or convincing",
+    "partners": [
+      { "phrase": "compelling argument", "example": "She made a *compelling argument*." },
+      { "phrase": "compelling evidence", "example": "There is *compelling evidence* that sleep helps memory." },
+      { "phrase": "compelling story", "example": "The book tells a *compelling story*." }
+    ],
+    "sentences": [
+      { "prompt": "He gave a *very convincing* reason.", "answer": "He gave a *compelling* reason." },
+      { "prompt": "The show was *so interesting I couldn't stop watching*.", "answer": "The show was *compelling*." }
+    ]
+  },
+  {
+    "word": "fluctuate",
+    "meaning": "to change often, going up and down",
+    "partners": [
+      { "phrase": "fluctuate wildly", "example": "Prices *fluctuate wildly* in winter." },
+      { "phrase": "fluctuate between", "example": "Temperatures *fluctuate between* 20 and 40 degrees." },
+      { "phrase": "fluctuating prices", "example": "*Fluctuating prices* make planning hard." }
+    ],
+    "sentences": [
+      { "prompt": "Gas prices *go up and down* every week.", "answer": "Gas prices *fluctuate* every week." },
+      { "prompt": "His mood *changes a lot*.", "answer": "His mood *fluctuates*." }
+    ]
+  },
+  {
+    "word": "contemplate",
+    "meaning": "to think deeply about something; to consider doing something",
+    "partners": [
+      { "phrase": "contemplate a move", "example": "They're *contemplating a move* to Texas." },
+      { "phrase": "contemplate the future", "example": "He sat by the lake, *contemplating the future*." },
+      { "phrase": "seriously contemplate", "example": "I'm *seriously contemplating* a career change." }
+    ],
+    "sentences": [
+      { "prompt": "I'm *thinking about* going back to school.", "answer": "I'm *contemplating* going back to school." },
+      { "prompt": "She *thought deeply about* the offer.", "answer": "She *contemplated* the offer." }
+    ]
+  },
+  {
+    "word": "shrewd",
+    "meaning": "clever and good at judging situations, especially for advantage",
+    "partners": [
+      { "phrase": "shrewd businessman", "example": "He is a *shrewd businessman*." },
+      { "phrase": "shrewd move", "example": "Buying early was a *shrewd move*." },
+      { "phrase": "shrewd judge", "example": "She is a *shrewd judge* of character." }
+    ],
+    "sentences": [
+      { "prompt": "She made a *smart, clever* investment.", "answer": "She made a *shrewd* investment." },
+      { "prompt": "He's *clever about* making deals.", "answer": "He's *shrewd* at making deals." }
+    ]
+  },
+  {
+    "word": "deteriorate",
+    "meaning": "to become worse",
+    "partners": [
+      { "phrase": "rapidly deteriorate", "example": "His health *rapidly deteriorated*." },
+      { "phrase": "deteriorating condition", "example": "The road is in *deteriorating condition*." },
+      { "phrase": "deteriorate into", "example": "The meeting *deteriorated into* an argument." }
+    ],
+    "sentences": [
+      { "prompt": "The weather *got worse* in the afternoon.", "answer": "The weather *deteriorated* in the afternoon." },
+      { "prompt": "The old building is *falling apart*.", "answer": "The old building is *deteriorating*." }
+    ]
+  },
+  {
+    "word": "obstacle",
+    "meaning": "something that blocks your way or progress",
+    "partners": [
+      { "phrase": "overcome an obstacle", "example": "She *overcame* every *obstacle*." },
+      { "phrase": "major obstacle", "example": "Cost is the *major obstacle*." },
+      { "phrase": "obstacle course", "example": "We ran the *obstacle course* at basic training." }
+    ],
+    "sentences": [
+      { "prompt": "Language was a *big problem in my way* at first.", "answer": "Language was a big *obstacle* at first." },
+      { "prompt": "The fallen tree was *blocking* the road.", "answer": "The fallen tree was an *obstacle* on the road." }
+    ]
+  },
+  {
+    "word": "justification",
+    "meaning": "a good reason for doing something",
+    "partners": [
+      { "phrase": "no justification", "example": "There is *no justification* for that behavior." },
+      { "phrase": "provide justification", "example": "Please *provide justification* for the purchase." },
+      { "phrase": "justification for", "example": "What's the *justification for* the delay?" }
+    ],
+    "sentences": [
+      { "prompt": "What's the *reason* for this change?", "answer": "What's the *justification* for this change?" },
+      { "prompt": "He gave a *good reason* for his decision.", "answer": "He gave a *justification* for his decision." }
+    ]
+  },
+  {
+    "word": "momentous",
+    "meaning": "very important, with big consequences",
+    "partners": [
+      { "phrase": "momentous occasion", "example": "Graduation is a *momentous occasion*." },
+      { "phrase": "momentous decision", "example": "Joining the Army was a *momentous decision*." },
+      { "phrase": "momentous event", "example": "The moon landing was a *momentous event*." }
+    ],
+    "sentences": [
+      { "prompt": "Buying our first house was a *very important* day.", "answer": "Buying our first house was a *momentous* day." },
+      { "prompt": "It was a *big, life-changing* decision.", "answer": "It was a *momentous* decision." }
+    ]
+  },
+  {
+    "word": "substantial",
+    "meaning": "large in size, amount, or importance",
+    "partners": [
+      { "phrase": "substantial amount", "example": "It costs a *substantial amount* of money." },
+      { "phrase": "substantial increase", "example": "There was a *substantial increase* in sales." },
+      { "phrase": "substantial evidence", "example": "We have *substantial evidence*." }
+    ],
+    "sentences": [
+      { "prompt": "We made *big* progress this year.", "answer": "We made *substantial* progress this year." },
+      { "prompt": "He got a *large* raise.", "answer": "He got a *substantial* raise." }
+    ]
+  },
+  {
+    "word": "negligible",
+    "meaning": "so small it is not important",
+    "partners": [
+      { "phrase": "negligible impact", "example": "The change had a *negligible impact*." },
+      { "phrase": "negligible risk", "example": "The risk is *negligible*." },
+      { "phrase": "negligible difference", "example": "The *difference* is *negligible*." }
+    ],
+    "sentences": [
+      { "prompt": "The cost is *so small it doesn't matter*.", "answer": "The cost is *negligible*." },
+      { "prompt": "There was only a *tiny* effect.", "answer": "There was only a *negligible* effect." }
+    ]
+  },
+  {
+    "word": "contend",
+    "meaning": "to argue that something is true; to compete",
+    "partners": [
+      { "phrase": "contend that", "example": "Experts *contend that* the plan won't work." },
+      { "phrase": "contend with", "example": "We had to *contend with* bad weather." },
+      { "phrase": "contend for", "example": "Five teams *contend for* the title." }
+    ],
+    "sentences": [
+      { "prompt": "He *argues* that the rule is unfair.", "answer": "He *contends* that the rule is unfair." },
+      { "prompt": "We had to *deal with* heavy traffic.", "answer": "We had to *contend with* heavy traffic." }
+    ]
+  },
+  {
+    "word": "recommend",
+    "meaning": "to suggest something as good or suitable",
+    "partners": [
+      { "phrase": "highly recommend", "example": "I *highly recommend* this book." },
+      { "phrase": "recommend that", "example": "I *recommend that* you rest." },
+      { "phrase": "strongly recommend", "example": "Doctors *strongly recommend* exercise." }
+    ],
+    "sentences": [
+      { "prompt": "I *suggest* you try the new app.", "answer": "I *recommend* you try the new app." },
+      { "prompt": "She *said good things about* the restaurant.", "answer": "She *recommended* the restaurant." }
+    ]
+  },
+  {
+    "word": "scrutinize",
+    "meaning": "to examine something very carefully",
+    "partners": [
+      { "phrase": "closely scrutinize", "example": "Auditors *closely scrutinized* the budget." },
+      { "phrase": "scrutinize the details", "example": "Always *scrutinize the details* of a contract." },
+      { "phrase": "under scrutiny", "example": "His decisions are *under scrutiny*." }
+    ],
+    "sentences": [
+      { "prompt": "The inspector *looked very carefully at* every room.", "answer": "The inspector *scrutinized* every room." },
+      { "prompt": "*Check carefully* the numbers before you submit.", "answer": "*Scrutinize* the numbers before you submit." }
+    ]
+  },
+  {
+    "word": "modify",
+    "meaning": "to change something slightly",
+    "partners": [
+      { "phrase": "modify a plan", "example": "We *modified the plan* after the meeting." },
+      { "phrase": "slightly modified", "example": "The design was *slightly modified*." },
+      { "phrase": "modify behavior", "example": "Rewards can *modify behavior*." }
+    ],
+    "sentences": [
+      { "prompt": "I *changed* the code a little.", "answer": "I *modified* the code a little." },
+      { "prompt": "We *adjusted* the training schedule.", "answer": "We *modified* the training schedule." }
+    ]
+  },
+  {
+    "word": "endeavor",
+    "meaning": "a serious effort to do something; to try hard",
+    "partners": [
+      { "phrase": "new endeavor", "example": "Good luck in your *new endeavor*." },
+      { "phrase": "endeavor to", "example": "We *endeavor to* answer all emails in a day." },
+      { "phrase": "business endeavor", "example": "His *business endeavor* was a success." }
+    ],
+    "sentences": [
+      { "prompt": "We *try hard* to finish on time.", "answer": "We *endeavor* to finish on time." },
+      { "prompt": "Starting a company is a *big effort*.", "answer": "Starting a company is a big *endeavor*." }
+    ]
+  },
+  {
+    "word": "conquer",
+    "meaning": "to defeat or overcome something",
+    "partners": [
+      { "phrase": "conquer fear", "example": "She *conquered* her *fear* of heights." },
+      { "phrase": "conquer the world", "example": "The empire wanted to *conquer the world*." },
+      { "phrase": "conquer a challenge", "example": "Together we can *conquer* any *challenge*." }
+    ],
+    "sentences": [
+      { "prompt": "He finally *beat* his fear of public speaking.", "answer": "He finally *conquered* his fear of public speaking." },
+      { "prompt": "The army *took control of* the city.", "answer": "The army *conquered* the city." }
+    ]
+  },
+  {
+    "word": "avert",
+    "meaning": "to prevent something bad from happening",
+    "partners": [
+      { "phrase": "avert a crisis", "example": "Quick action *averted a crisis*." },
+      { "phrase": "avert disaster", "example": "The pilot *averted disaster*." },
+      { "phrase": "avert your eyes", "example": "She *averted her eyes* from the accident." }
+    ],
+    "sentences": [
+      { "prompt": "The quick fix *prevented* a major outage.", "answer": "The quick fix *averted* a major outage." },
+      { "prompt": "Talks *stopped* the strike *from happening*.", "answer": "Talks *averted* the strike." }
+    ]
+  },
+  {
+    "word": "recuperate",
+    "meaning": "to recover after illness or effort",
+    "partners": [
+      { "phrase": "recuperate from", "example": "He is *recuperating from* surgery." },
+      { "phrase": "time to recuperate", "example": "Give your body *time to recuperate*." },
+      { "phrase": "fully recuperate", "example": "She *fully recuperated* after a week." }
+    ],
+    "sentences": [
+      { "prompt": "I need a few days to *recover* after the field exercise.", "answer": "I need a few days to *recuperate* after the field exercise." },
+      { "prompt": "She is *getting better* at home.", "answer": "She is *recuperating* at home." }
+    ]
+  },
+  {
+    "word": "elated",
+    "meaning": "extremely happy and excited",
+    "partners": [
+      { "phrase": "elated by", "example": "She was *elated by* the news." },
+      { "phrase": "feel elated", "example": "I *felt elated* after the win." },
+      { "phrase": "elated mood", "example": "The team was in an *elated mood*." }
+    ],
+    "sentences": [
+      { "prompt": "I was *super happy* when I passed the exam.", "answer": "I was *elated* when I passed the exam." },
+      { "prompt": "The fans were *extremely excited*.", "answer": "The fans were *elated*." }
+    ]
+  },
+  {
+    "word": "forlorn",
+    "meaning": "sad and lonely",
+    "partners": [
+      { "phrase": "forlorn look", "example": "The puppy had a *forlorn look*." },
+      { "phrase": "forlorn hope", "example": "It was a *forlorn hope*." },
+      { "phrase": "look forlorn", "example": "He *looked forlorn* after his friends left." }
+    ],
+    "sentences": [
+      { "prompt": "The child looked *sad and lonely* at the bus stop.", "answer": "The child looked *forlorn* at the bus stop." },
+      { "prompt": "The empty house felt *lonely and abandoned*.", "answer": "The empty house felt *forlorn*." }
+    ]
+  },
+  {
+    "word": "despondent",
+    "meaning": "very sad and without hope",
+    "partners": [
+      { "phrase": "despondent over", "example": "He was *despondent over* the loss." },
+      { "phrase": "grow despondent", "example": "She *grew despondent* after months without work." },
+      { "phrase": "deeply despondent", "example": "The team was *deeply despondent*." }
+    ],
+    "sentences": [
+      { "prompt": "He felt *hopeless and down* after the rejection.", "answer": "He felt *despondent* after the rejection." },
+      { "prompt": "She became *very discouraged*.", "answer": "She became *despondent*." }
+    ]
+  },
+  {
+    "word": "exasperated",
+    "meaning": "extremely annoyed and frustrated",
+    "partners": [
+      { "phrase": "exasperated by", "example": "I was *exasperated by* the delays." },
+      { "phrase": "exasperated sigh", "example": "She let out an *exasperated sigh*." },
+      { "phrase": "increasingly exasperated", "example": "He grew *increasingly exasperated*." }
+    ],
+    "sentences": [
+      { "prompt": "I'm *really annoyed and frustrated* with this printer.", "answer": "I'm *exasperated* with this printer." },
+      { "prompt": "The coach was *fed up* with the mistakes.", "answer": "The coach was *exasperated* by the mistakes." }
+    ]
+  },
+  {
+    "word": "resentful",
+    "meaning": "bitter about being treated unfairly",
+    "partners": [
+      { "phrase": "resentful of", "example": "He is *resentful of* his brother's success." },
+      { "phrase": "feel resentful", "example": "Workers *feel resentful* about the pay cuts." },
+      { "phrase": "resentful silence", "example": "She sat in *resentful silence*." }
+    ],
+    "sentences": [
+      { "prompt": "He felt *bitter* about being passed over.", "answer": "He felt *resentful* about being passed over." },
+      { "prompt": "She was *angry about the unfairness*.", "answer": "She was *resentful*." }
+    ]
+  },
+  {
+    "word": "wistful",
+    "meaning": "sadly thinking about something you miss or want",
+    "partners": [
+      { "phrase": "wistful smile", "example": "She gave a *wistful smile*." },
+      { "phrase": "wistful look", "example": "He had a *wistful look* when he talked about home." },
+      { "phrase": "feel wistful", "example": "I *feel wistful* when I hear old songs." }
+    ],
+    "sentences": [
+      { "prompt": "He looked *sad and missing the past* when he saw the photos.", "answer": "He looked *wistful* when he saw the photos." },
+      { "prompt": "She spoke in a *longing, nostalgic* way about her hometown.", "answer": "She spoke *wistfully* about her hometown." }
+    ]
+  },
+  {
+    "word": "disillusioned",
+    "meaning": "disappointed after learning the truth about something",
+    "partners": [
+      { "phrase": "disillusioned with", "example": "He became *disillusioned with* politics." },
+      { "phrase": "deeply disillusioned", "example": "Voters are *deeply disillusioned*." },
+      { "phrase": "grow disillusioned", "example": "She *grew disillusioned* with the job." }
+    ],
+    "sentences": [
+      { "prompt": "He was *disappointed after seeing the truth* about the company.", "answer": "He was *disillusioned* with the company." },
+      { "prompt": "Many young workers feel *let down* by the system.", "answer": "Many young workers feel *disillusioned* by the system." }
+    ]
+  },
+  {
+    "word": "euphoric",
+    "meaning": "feeling intense happiness and excitement",
+    "partners": [
+      { "phrase": "feel euphoric", "example": "Runners often *feel euphoric* after a race." },
+      { "phrase": "euphoric mood", "example": "The crowd was in a *euphoric mood*." },
+      { "phrase": "euphoric celebration", "example": "There was a *euphoric celebration* after the final." }
+    ],
+    "sentences": [
+      { "prompt": "I felt *extremely happy and excited* after the win.", "answer": "I felt *euphoric* after the win." },
+      { "prompt": "The crowd was *wild with joy*.", "answer": "The crowd was *euphoric*." }
+    ]
+  },
+  {
+    "word": "disconcerted",
+    "meaning": "unsettled and a little confused or worried",
+    "partners": [
+      { "phrase": "disconcerted by", "example": "She was *disconcerted by* his silence." },
+      { "phrase": "look disconcerted", "example": "He *looked disconcerted* by the question." },
+      { "phrase": "slightly disconcerted", "example": "I felt *slightly disconcerted*." }
+    ],
+    "sentences": [
+      { "prompt": "I was *a little uneasy and confused* by his reaction.", "answer": "I was *disconcerted* by his reaction." },
+      { "prompt": "The strange noise *made* us *uneasy*.", "answer": "The strange noise *disconcerted* us." }
+    ]
+  },
+  {
+    "word": "indignant",
+    "meaning": "angry because something is unfair",
+    "partners": [
+      { "phrase": "indignant at", "example": "She was *indignant at* the accusation." },
+      { "phrase": "indignant response", "example": "He gave an *indignant response*." },
+      { "phrase": "grow indignant", "example": "The crowd *grew indignant*." }
+    ],
+    "sentences": [
+      { "prompt": "He was *angry about the unfair* treatment.", "answer": "He was *indignant* about the treatment." },
+      { "prompt": "She gave an *offended, angry* reply.", "answer": "She gave an *indignant* reply." }
+    ]
+  },
+  {
+    "word": "remorseful",
+    "meaning": "feeling sorry for something wrong you did",
+    "partners": [
+      { "phrase": "deeply remorseful", "example": "He was *deeply remorseful* for his words." },
+      { "phrase": "remorseful about", "example": "She felt *remorseful about* missing the game." },
+      { "phrase": "remorseful apology", "example": "He gave a *remorseful apology*." }
+    ],
+    "sentences": [
+      { "prompt": "He felt *very sorry* for what he said.", "answer": "He felt *remorseful* for what he said." },
+      { "prompt": "She looked *guilty and regretful*.", "answer": "She looked *remorseful*." }
+    ]
+  },
+  {
+    "word": "disheartened",
+    "meaning": "having lost hope or confidence",
+    "partners": [
+      { "phrase": "disheartened by", "example": "The team was *disheartened by* the loss." },
+      { "phrase": "feel disheartened", "example": "Don't *feel disheartened* by one bad grade." },
+      { "phrase": "deeply disheartened", "example": "She was *deeply disheartened*." }
+    ],
+    "sentences": [
+      { "prompt": "I felt *discouraged* after the interview.", "answer": "I felt *disheartened* after the interview." },
+      { "prompt": "The players were *losing hope*.", "answer": "The players were *disheartened*." }
+    ]
+  },
+  {
+    "word": "dismayed",
+    "meaning": "shocked and disappointed",
+    "partners": [
+      { "phrase": "dismayed by", "example": "We were *dismayed by* the results." },
+      { "phrase": "dismayed to learn", "example": "I was *dismayed to learn* he quit." },
+      { "phrase": "to my dismay", "example": "*To my dismay*, the store was closed." }
+    ],
+    "sentences": [
+      { "prompt": "She was *shocked and disappointed* by the news.", "answer": "She was *dismayed* by the news." },
+      { "prompt": "Fans were *upset and surprised* by the trade.", "answer": "Fans were *dismayed* by the trade." }
+    ]
+  },
+  {
+    "word": "perturbed",
+    "meaning": "worried or anxious",
+    "partners": [
+      { "phrase": "perturbed by", "example": "He was *perturbed by* the rumors." },
+      { "phrase": "seem perturbed", "example": "She *seemed perturbed* after the call." },
+      { "phrase": "deeply perturbed", "example": "The commander was *deeply perturbed*." }
+    ],
+    "sentences": [
+      { "prompt": "He looked *worried and bothered* after the meeting.", "answer": "He looked *perturbed* after the meeting." },
+      { "prompt": "The news *made* her *anxious*.", "answer": "The news *perturbed* her." }
+    ]
+  },
+  {
+    "word": "crestfallen",
+    "meaning": "suddenly sad and disappointed",
+    "partners": [
+      { "phrase": "look crestfallen", "example": "He *looked crestfallen* when he heard the score." },
+      { "phrase": "crestfallen face", "example": "I saw her *crestfallen face*." },
+      { "phrase": "utterly crestfallen", "example": "The kids were *utterly crestfallen*." }
+    ],
+    "sentences": [
+      { "prompt": "He looked *suddenly very disappointed* when he lost.", "answer": "He looked *crestfallen* when he lost." },
+      { "prompt": "She was *let down and sad* about the cancelled trip.", "answer": "She was *crestfallen* about the cancelled trip." }
+    ]
+  },
+  {
+    "word": "inconsolable",
+    "meaning": "so sad that no one can comfort you",
+    "partners": [
+      { "phrase": "utterly inconsolable", "example": "She was *utterly inconsolable*." },
+      { "phrase": "inconsolable grief", "example": "He was lost in *inconsolable grief*." },
+      { "phrase": "remain inconsolable", "example": "The fans *remained inconsolable*." }
+    ],
+    "sentences": [
+      { "prompt": "The child was *too upset to be comforted*.", "answer": "The child was *inconsolable*." },
+      { "prompt": "He cried and *nothing could make him feel better*.", "answer": "He cried and was *inconsolable*." }
+    ]
+  },
+  {
+    "word": "authenticate",
+    "meaning": "to prove that something or someone is real or genuine",
+    "partners": [
+      { "phrase": "authenticate a user", "example": "The app uses a code to *authenticate a user*." },
+      { "phrase": "authenticate a document", "example": "Experts *authenticated the document*." },
+      { "phrase": "two-factor authentication", "example": "Turn on *two-factor authentication* for your email." }
+    ],
+    "sentences": [
+      { "prompt": "You must *confirm your identity* before logging in.", "answer": "You must *authenticate* before logging in." },
+      { "prompt": "The expert *proved real* the old painting.", "answer": "The expert *authenticated* the old painting." }
+    ]
+  },
+  {
+    "word": "elaborate",
+    "meaning": "to explain in more detail; also very detailed and complex",
+    "partners": [
+      { "phrase": "elaborate on", "example": "Can you *elaborate on* that point?" },
+      { "phrase": "elaborate plan", "example": "They made an *elaborate plan*." },
+      { "phrase": "elaborate design", "example": "The cake had an *elaborate design*." }
+    ],
+    "sentences": [
+      { "prompt": "Could you *explain more* about your idea?", "answer": "Could you *elaborate* on your idea?" },
+      { "prompt": "They had a *very detailed and complex* plan.", "answer": "They had an *elaborate* plan." }
+    ]
+  },
+  {
+    "word": "mitigate",
+    "meaning": "to make something bad less serious",
+    "partners": [
+      { "phrase": "mitigate risk", "example": "We must *mitigate risk* before the mission." },
+      { "phrase": "mitigate the impact", "example": "Planning can *mitigate the impact* of delays." },
+      { "phrase": "mitigate damage", "example": "Quick action *mitigated damage*." }
+    ],
+    "sentences": [
+      { "prompt": "Backups *reduce the damage of* data loss.", "answer": "Backups *mitigate* data loss." },
+      { "prompt": "We took steps to *lower* the risk.", "answer": "We took steps to *mitigate* the risk." }
+    ]
+  },
+  {
+    "word": "disseminate",
+    "meaning": "to spread information widely",
+    "partners": [
+      { "phrase": "disseminate information", "example": "The office will *disseminate information* to all units." },
+      { "phrase": "widely disseminated", "example": "The report was *widely disseminated*." },
+      { "phrase": "disseminate findings", "example": "Researchers *disseminate findings* in journals." }
+    ],
+    "sentences": [
+      { "prompt": "Please *spread* the memo to everyone.", "answer": "Please *disseminate* the memo to everyone." },
+      { "prompt": "The news was *shared widely* online.", "answer": "The news was *widely disseminated* online." }
+    ]
+  },
+  {
+    "word": "assess",
+    "meaning": "to judge or evaluate something",
+    "partners": [
+      { "phrase": "assess the situation", "example": "Take a minute to *assess the situation*." },
+      { "phrase": "assess the damage", "example": "Engineers came to *assess the damage*." },
+      { "phrase": "assess performance", "example": "Supervisors *assess performance* every year." }
+    ],
+    "sentences": [
+      { "prompt": "We need to *evaluate* the risks first.", "answer": "We need to *assess* the risks first." },
+      { "prompt": "The doctor *checked and judged* his injury.", "answer": "The doctor *assessed* his injury." }
+    ]
+  },
+  {
+    "word": "collate",
+    "meaning": "to collect and organize information",
+    "partners": [
+      { "phrase": "collate data", "example": "I *collated data* from all five sections." },
+      { "phrase": "collate information", "example": "Staff *collate information* for the weekly report." },
+      { "phrase": "collate results", "example": "We will *collate results* after the survey." }
+    ],
+    "sentences": [
+      { "prompt": "Please *gather and organize* the reports by Friday.", "answer": "Please *collate* the reports by Friday." },
+      { "prompt": "She *put together* the feedback into one file.", "answer": "She *collated* the feedback into one file." }
+    ]
+  },
+  {
+    "word": "ascend",
+    "meaning": "to go up or climb",
+    "partners": [
+      { "phrase": "ascend the stairs", "example": "He slowly *ascended the stairs*." },
+      { "phrase": "ascend to power", "example": "She *ascended to power* young." },
+      { "phrase": "ascending order", "example": "Sort the list in *ascending order*." }
+    ],
+    "sentences": [
+      { "prompt": "The plane *went up* quickly.", "answer": "The plane *ascended* quickly." },
+      { "prompt": "We *climbed* the mountain at dawn.", "answer": "We *ascended* the mountain at dawn." }
+    ]
+  },
+  {
+    "word": "feasible",
+    "meaning": "possible and practical to do",
+    "partners": [
+      { "phrase": "economically feasible", "example": "The plan isn't *economically feasible*." },
+      { "phrase": "feasible option", "example": "That's the only *feasible option*." },
+      { "phrase": "feasibility study", "example": "We ran a *feasibility study*." }
+    ],
+    "sentences": [
+      { "prompt": "Is it *possible and practical* to finish by Friday?", "answer": "Is it *feasible* to finish by Friday?" },
+      { "prompt": "The idea is *doable*.", "answer": "The idea is *feasible*." }
+    ]
+  },
+  {
+    "word": "essential",
+    "meaning": "absolutely necessary; very important",
+    "partners": [
+      { "phrase": "essential for", "example": "Water is *essential for* life." },
+      { "phrase": "absolutely essential", "example": "Teamwork is *absolutely essential*." },
+      { "phrase": "essential skills", "example": "Communication is one of the *essential skills*." }
+    ],
+    "sentences": [
+      { "prompt": "Good sleep is *very important* for recovery.", "answer": "Good sleep is *essential* for recovery." },
+      { "prompt": "A map is *necessary* for this hike.", "answer": "A map is *essential* for this hike." }
+    ]
+  },
+  {
+    "word": "impeccable",
+    "meaning": "perfect; without any mistakes",
+    "partners": [
+      { "phrase": "impeccable taste", "example": "She has *impeccable taste*." },
+      { "phrase": "impeccable record", "example": "He has an *impeccable record*." },
+      { "phrase": "impeccable timing", "example": "Your timing was *impeccable*." }
+    ],
+    "sentences": [
+      { "prompt": "His uniform was *perfect, without a single mistake*.", "answer": "His uniform was *impeccable*." },
+      { "prompt": "She speaks *perfect* English.", "answer": "She speaks *impeccable* English." }
+    ]
+  },
+  {
+    "word": "predominant",
+    "meaning": "most common or most powerful",
+    "partners": [
+      { "phrase": "predominant view", "example": "The *predominant view* is that the plan works." },
+      { "phrase": "predominant color", "example": "Blue is the *predominant color* in the logo." },
+      { "phrase": "predominant role", "example": "Technology plays a *predominant role* today." }
+    ],
+    "sentences": [
+      { "prompt": "Spanish is the *most common* language here.", "answer": "Spanish is the *predominant* language here." },
+      { "prompt": "The *main* feeling was relief.", "answer": "The *predominant* feeling was relief." }
+    ]
+  },
+  {
+    "word": "articulate",
+    "meaning": "to express ideas clearly; also able to speak clearly",
+    "partners": [
+      { "phrase": "articulate a vision", "example": "Leaders must *articulate a vision*." },
+      { "phrase": "highly articulate", "example": "She is *highly articulate*." },
+      { "phrase": "articulate thoughts", "example": "Writing helps me *articulate* my *thoughts*." }
+    ],
+    "sentences": [
+      { "prompt": "He *explained clearly* his goals.", "answer": "He *articulated* his goals." },
+      { "prompt": "She is a *clear and well-spoken* speaker.", "answer": "She is an *articulate* speaker." }
+    ]
+  },
+  {
+    "word": "evident",
+    "meaning": "clear and easy to see",
+    "partners": [
+      { "phrase": "clearly evident", "example": "Her talent was *clearly evident*." },
+      { "phrase": "it is evident that", "example": "*It is evident that* he worked hard." },
+      { "phrase": "become evident", "example": "The problem *became evident* later." }
+    ],
+    "sentences": [
+      { "prompt": "It was *easy to see* that he was tired.", "answer": "It was *evident* that he was tired." },
+      { "prompt": "His effort was *clear to everyone*.", "answer": "His effort was *evident*." }
+    ]
+  },
+  {
+    "word": "adequate",
+    "meaning": "enough; good enough",
+    "partners": [
+      { "phrase": "adequate time", "example": "Give yourself *adequate time* to prepare." },
+      { "phrase": "adequate resources", "example": "The team lacks *adequate resources*." },
+      { "phrase": "more than adequate", "example": "The pay is *more than adequate*." }
+    ],
+    "sentences": [
+      { "prompt": "Make sure you have *enough* water.", "answer": "Make sure you have *adequate* water." },
+      { "prompt": "The hotel was *okay, good enough*.", "answer": "The hotel was *adequate*." }
+    ]
+  },
+  {
+    "word": "consequent",
+    "meaning": "happening as a result of something (formal)",
+    "partners": [
+      { "phrase": "consequent upon", "example": "Delays *consequent upon* the storm hurt sales." },
+      { "phrase": "consequent loss", "example": "The fire and the *consequent loss* of jobs hurt the town." },
+      { "phrase": "consequently", "example": "He missed the bus and *consequently* was late." }
+    ],
+    "sentences": [
+      { "prompt": "The storm and the *resulting* power outage lasted days.", "answer": "The storm and the *consequent* power outage lasted days." },
+      { "prompt": "He didn't study and, *as a result*, failed.", "answer": "He didn't study and *consequently* failed." }
+    ]
+  },
+  {
+    "word": "agonizing",
+    "meaning": "causing great pain or worry",
+    "partners": [
+      { "phrase": "agonizing pain", "example": "He was in *agonizing pain*." },
+      { "phrase": "agonizing decision", "example": "Leaving my family was an *agonizing decision*." },
+      { "phrase": "agonizing wait", "example": "The *agonizing wait* for results ended." }
+    ],
+    "sentences": [
+      { "prompt": "The broken leg was *very painful*.", "answer": "The broken leg was *agonizing*." },
+      { "prompt": "Waiting for the news was *extremely stressful*.", "answer": "Waiting for the news was *agonizing*." }
+    ]
+  },
+  {
+    "word": "gloomy",
+    "meaning": "dark or sad; without hope",
+    "partners": [
+      { "phrase": "gloomy weather", "example": "*Gloomy weather* makes me sleepy." },
+      { "phrase": "gloomy forecast", "example": "The economists gave a *gloomy forecast*." },
+      { "phrase": "gloomy mood", "example": "He's been in a *gloomy mood* all week." }
+    ],
+    "sentences": [
+      { "prompt": "It's a *very dark and gray* day.", "answer": "It's a *gloomy* day." },
+      { "prompt": "The news put everyone in a *sad, down* mood.", "answer": "The news put everyone in a *gloomy* mood." }
+    ]
+  },
+  {
+    "word": "soaked",
+    "meaning": "completely wet",
+    "partners": [
+      { "phrase": "soaked to the skin", "example": "We got *soaked to the skin* in the storm." },
+      { "phrase": "soaked with sweat", "example": "His shirt was *soaked with sweat*." },
+      { "phrase": "get soaked", "example": "Bring an umbrella or you'll *get soaked*." }
+    ],
+    "sentences": [
+      { "prompt": "I got *very wet* walking home.", "answer": "I got *soaked* walking home." },
+      { "prompt": "My boots were *completely wet*.", "answer": "My boots were *soaked*." }
+    ]
+  },
+  {
+    "word": "arid",
+    "meaning": "very dry, with little rain",
+    "partners": [
+      { "phrase": "arid climate", "example": "Arizona has an *arid climate*." },
+      { "phrase": "arid land", "example": "Little grows on the *arid land*." },
+      { "phrase": "arid region", "example": "Water is precious in *arid regions*." }
+    ],
+    "sentences": [
+      { "prompt": "The desert is *very dry*.", "answer": "The desert is *arid*." },
+      { "prompt": "It's a *dry, rainless* area.", "answer": "It's an *arid* area." }
+    ]
+  },
+  {
+    "word": "silky",
+    "meaning": "very smooth and soft",
+    "partners": [
+      { "phrase": "silky smooth", "example": "The sauce is *silky smooth*." },
+      { "phrase": "silky hair", "example": "She has *silky hair*." },
+      { "phrase": "silky texture", "example": "The fabric has a *silky texture*." }
+    ],
+    "sentences": [
+      { "prompt": "The puppy's fur is *very smooth and soft*.", "answer": "The puppy's fur is *silky*." },
+      { "prompt": "The new paint has a *very smooth* finish.", "answer": "The new paint has a *silky* finish." }
+    ]
+  },
+  {
+    "word": "coarse",
+    "meaning": "rough to touch; also rude",
+    "partners": [
+      { "phrase": "coarse sand", "example": "The beach has *coarse sand*." },
+      { "phrase": "coarse fabric", "example": "The uniform is made of *coarse fabric*." },
+      { "phrase": "coarse language", "example": "Please avoid *coarse language* here." }
+    ],
+    "sentences": [
+      { "prompt": "This blanket feels *very rough*.", "answer": "This blanket feels *coarse*." },
+      { "prompt": "His jokes were *rude and crude*.", "answer": "His jokes were *coarse*." }
+    ]
+  },
+  {
+    "word": "razor-sharp",
+    "meaning": "extremely sharp; also very intelligent",
+    "partners": [
+      { "phrase": "razor-sharp knife", "example": "Chefs use *razor-sharp knives*." },
+      { "phrase": "razor-sharp mind", "example": "She has a *razor-sharp mind*." },
+      { "phrase": "razor-sharp focus", "example": "He played with *razor-sharp focus*." }
+    ],
+    "sentences": [
+      { "prompt": "The blade is *very, very sharp*.", "answer": "The blade is *razor-sharp*." },
+      { "prompt": "Her memory is *extremely quick and clear*.", "answer": "Her memory is *razor-sharp*." }
+    ]
+  },
+  {
+    "word": "superficial",
+    "meaning": "only on the surface; not deep or serious",
+    "partners": [
+      { "phrase": "superficial wound", "example": "It's just a *superficial wound*." },
+      { "phrase": "superficial knowledge", "example": "He has only *superficial knowledge* of the topic." },
+      { "phrase": "superficial changes", "example": "The update made only *superficial changes*." }
+    ],
+    "sentences": [
+      { "prompt": "The cut was *not deep*.", "answer": "The cut was *superficial*." },
+      { "prompt": "Their conversation was *shallow and not serious*.", "answer": "Their conversation was *superficial*." }
+    ]
+  },
+  {
+    "word": "vast",
+    "meaning": "extremely large in area or amount",
+    "partners": [
+      { "phrase": "vast majority", "example": "The *vast majority* of soldiers passed." },
+      { "phrase": "vast amount", "example": "There's a *vast amount* of data." },
+      { "phrase": "vast ocean", "example": "They crossed the *vast ocean*." }
+    ],
+    "sentences": [
+      { "prompt": "Most people, *a very large number*, agreed.", "answer": "The *vast majority* agreed." },
+      { "prompt": "Texas is a *very wide and huge* state.", "answer": "Texas is a *vast* state." }
+    ]
+  },
+  {
+    "word": "slender",
+    "meaning": "thin in an attractive way; small in amount",
+    "partners": [
+      { "phrase": "slender figure", "example": "She has a *slender figure*." },
+      { "phrase": "slender chance", "example": "There's only a *slender chance* of winning." },
+      { "phrase": "slender majority", "example": "They won by a *slender majority*." }
+    ],
+    "sentences": [
+      { "prompt": "The vase has a *long and thin* neck.", "answer": "The vase has a *slender* neck." },
+      { "prompt": "They won by a *very small* margin.", "answer": "They won by a *slender* margin." }
+    ]
+  },
+  {
+    "word": "novel",
+    "meaning": "new and original",
+    "partners": [
+      { "phrase": "novel idea", "example": "That's a *novel idea*." },
+      { "phrase": "novel approach", "example": "They took a *novel approach* to recruiting." },
+      { "phrase": "novel solution", "example": "The engineer found a *novel solution*." }
+    ],
+    "sentences": [
+      { "prompt": "She came up with a *new and original* way to teach.", "answer": "She came up with a *novel* way to teach." },
+      { "prompt": "This virus is *brand new*.", "answer": "This virus is *novel*." }
+    ]
+  },
+  {
+    "word": "potent",
+    "meaning": "very powerful or strong",
+    "partners": [
+      { "phrase": "potent medicine", "example": "This is a *potent medicine*." },
+      { "phrase": "potent symbol", "example": "The flag is a *potent symbol*." },
+      { "phrase": "potent combination", "example": "Speed and skill are a *potent combination*." }
+    ],
+    "sentences": [
+      { "prompt": "This coffee is *very strong*.", "answer": "This coffee is *potent*." },
+      { "prompt": "It's a *very powerful* message.", "answer": "It's a *potent* message." }
+    ]
+  },
+  {
+    "word": "significant",
+    "meaning": "important or large enough to notice",
+    "partners": [
+      { "phrase": "significant impact", "example": "The change had a *significant impact*." },
+      { "phrase": "significant difference", "example": "There's a *significant difference* in cost." },
+      { "phrase": "statistically significant", "example": "The results are *statistically significant*." }
+    ],
+    "sentences": [
+      { "prompt": "This is a *very important* moment for the team.", "answer": "This is a *significant* moment for the team." },
+      { "prompt": "We saw a *big, noticeable* improvement.", "answer": "We saw a *significant* improvement." }
+    ]
+  },
+  {
+    "word": "intelligent",
+    "meaning": "smart; able to learn and understand well",
+    "partners": [
+      { "phrase": "highly intelligent", "example": "Dolphins are *highly intelligent*." },
+      { "phrase": "intelligent design", "example": "The app has an *intelligent design*." },
+      { "phrase": "intelligent question", "example": "That's an *intelligent question*." }
+    ],
+    "sentences": [
+      { "prompt": "She is a *very smart* engineer.", "answer": "She is an *intelligent* engineer." },
+      { "prompt": "He asked a *smart* question.", "answer": "He asked an *intelligent* question." }
+    ]
+  },
+  {
+    "word": "assist",
+    "meaning": "to help (formal)",
+    "partners": [
+      { "phrase": "assist with", "example": "Can you *assist with* the setup?" },
+      { "phrase": "assist in", "example": "She *assisted in* the investigation." },
+      { "phrase": "happy to assist", "example": "I'm *happy to assist*." }
+    ],
+    "sentences": [
+      { "prompt": "Can I *help* you with that?", "answer": "Can I *assist* you with that?" },
+      { "prompt": "He *helped* the commander during the briefing.", "answer": "He *assisted* the commander during the briefing." }
+    ]
+  },
+  {
+    "word": "purchase",
+    "meaning": "to buy (formal)",
+    "partners": [
+      { "phrase": "make a purchase", "example": "I *made a purchase* online." },
+      { "phrase": "purchase order", "example": "Submit a *purchase order* first." },
+      { "phrase": "proof of purchase", "example": "Keep your *proof of purchase*." }
+    ],
+    "sentences": [
+      { "prompt": "We need to *buy* new chairs.", "answer": "We need to *purchase* new chairs." },
+      { "prompt": "She *bought* a house last year.", "answer": "She *purchased* a house last year." }
+    ]
+  },
+  {
+    "word": "conclude",
+    "meaning": "to end; also to decide after thinking",
+    "partners": [
+      { "phrase": "conclude that", "example": "We *concluded that* the plan was too risky." },
+      { "phrase": "conclude with", "example": "The ceremony *concluded with* the national anthem." },
+      { "phrase": "in conclusion", "example": "*In conclusion*, the project was a success." }
+    ],
+    "sentences": [
+      { "prompt": "The meeting *ended* at noon.", "answer": "The meeting *concluded* at noon." },
+      { "prompt": "We *decided after thinking* that we need more data.", "answer": "We *concluded* that we need more data." }
+    ]
+  },
+  {
+    "word": "intriguing",
+    "meaning": "very interesting because it is unusual or mysterious",
+    "partners": [
+      { "phrase": "intriguing question", "example": "That's an *intriguing question*." },
+      { "phrase": "intriguing possibility", "example": "AI opens an *intriguing possibility*." },
+      { "phrase": "find it intriguing", "example": "I *find it intriguing* that he quit." }
+    ],
+    "sentences": [
+      { "prompt": "Her story was *very interesting and mysterious*.", "answer": "Her story was *intriguing*." },
+      { "prompt": "That's a *curious, interesting* idea.", "answer": "That's an *intriguing* idea." }
+    ]
+  },
+  {
+    "word": "valiant",
+    "meaning": "very brave and determined",
+    "partners": [
+      { "phrase": "valiant effort", "example": "The team made a *valiant effort*." },
+      { "phrase": "valiant soldier", "example": "He was a *valiant soldier*." },
+      { "phrase": "valiant attempt", "example": "She made a *valiant attempt* to finish the race." }
+    ],
+    "sentences": [
+      { "prompt": "They made a *very brave* attempt to save him.", "answer": "They made a *valiant* attempt to save him." },
+      { "prompt": "The *brave* firefighters fought all night.", "answer": "The *valiant* firefighters fought all night." }
+    ]
+  },
+  {
+    "word": "obnoxious",
+    "meaning": "extremely rude and annoying",
+    "partners": [
+      { "phrase": "obnoxious behavior", "example": "His *obnoxious behavior* ruined the party." },
+      { "phrase": "obnoxious fan", "example": "An *obnoxious fan* yelled at the players." },
+      { "phrase": "loud and obnoxious", "example": "The guy next to us was *loud and obnoxious*." }
+    ],
+    "sentences": [
+      { "prompt": "The customer was *very rude and annoying*.", "answer": "The customer was *obnoxious*." },
+      { "prompt": "Stop being so *irritating and rude*.", "answer": "Stop being so *obnoxious*." }
+    ]
+  },
+  {
+    "word": "self-centered",
+    "meaning": "thinking only about yourself",
+    "partners": [
+      { "phrase": "self-centered attitude", "example": "His *self-centered attitude* annoyed the team." },
+      { "phrase": "selfish and self-centered", "example": "She can be *selfish and self-centered*." },
+      { "phrase": "self-centered behavior", "example": "*Self-centered behavior* hurts teamwork." }
+    ],
+    "sentences": [
+      { "prompt": "He is *very selfish and only thinks about himself*.", "answer": "He is *self-centered*." },
+      { "prompt": "She's too *focused on herself* to notice others.", "answer": "She's too *self-centered* to notice others." }
+    ]
+  },
+  {
+    "word": "distrustful",
+    "meaning": "not trusting someone or something",
+    "partners": [
+      { "phrase": "distrustful of", "example": "He is *distrustful of* strangers." },
+      { "phrase": "deeply distrustful", "example": "Voters are *deeply distrustful*." },
+      { "phrase": "distrustful look", "example": "She gave me a *distrustful look*." }
+    ],
+    "sentences": [
+      { "prompt": "She is *very suspicious* of salespeople.", "answer": "She is *distrustful* of salespeople." },
+      { "prompt": "He's *not trusting* of new people.", "answer": "He's *distrustful* of new people." }
+    ]
+  },
+  {
+    "word": "hostile",
+    "meaning": "unfriendly and aggressive",
+    "partners": [
+      { "phrase": "hostile environment", "example": "It was a *hostile environment*." },
+      { "phrase": "hostile takeover", "example": "The company faced a *hostile takeover*." },
+      { "phrase": "hostile toward", "example": "He was *hostile toward* the new rules." }
+    ],
+    "sentences": [
+      { "prompt": "The crowd was *very aggressive*.", "answer": "The crowd was *hostile*." },
+      { "prompt": "She gave me an *unfriendly, angry* look.", "answer": "She gave me a *hostile* look." }
+    ]
+  },
+  {
+    "word": "controlling",
+    "meaning": "wanting to control other people's actions",
+    "partners": [
+      { "phrase": "controlling partner", "example": "She left a *controlling partner*." },
+      { "phrase": "controlling boss", "example": "A *controlling boss* checks every email." },
+      { "phrase": "controlling behavior", "example": "*Controlling behavior* destroys trust." }
+    ],
+    "sentences": [
+      { "prompt": "Her boss is *very possessive and always in control*.", "answer": "Her boss is *controlling*." },
+      { "prompt": "He has a *bossy, dominating* attitude.", "answer": "He has a *controlling* attitude." }
+    ]
+  },
+  {
+    "word": "defiant",
+    "meaning": "openly refusing to obey",
+    "partners": [
+      { "phrase": "defiant attitude", "example": "The teenager had a *defiant attitude*." },
+      { "phrase": "remain defiant", "example": "The protesters *remained defiant*." },
+      { "phrase": "defiant tone", "example": "He answered in a *defiant tone*." }
+    ],
+    "sentences": [
+      { "prompt": "The student was *very rebellious*.", "answer": "The student was *defiant*." },
+      { "prompt": "He gave a *bold, rebellious* answer.", "answer": "He gave a *defiant* answer." }
+    ]
+  },
+  {
+    "word": "conceited",
+    "meaning": "too proud of yourself; arrogant",
+    "partners": [
+      { "phrase": "conceited attitude", "example": "His *conceited attitude* turned people off." },
+      { "phrase": "vain and conceited", "example": "He is *vain and conceited*." },
+      { "phrase": "sound conceited", "example": "I don't want to *sound conceited*, but I won." }
+    ],
+    "sentences": [
+      { "prompt": "He's *very arrogant* about his looks.", "answer": "He's *conceited* about his looks." },
+      { "prompt": "She's *too proud of herself*.", "answer": "She's *conceited*." }
+    ]
+  },
+  {
+    "word": "miserly",
+    "meaning": "very unwilling to spend money",
+    "partners": [
+      { "phrase": "miserly boss", "example": "The *miserly boss* refused to buy coffee." },
+      { "phrase": "miserly amount", "example": "They paid a *miserly amount*." },
+      { "phrase": "miserly habits", "example": "His *miserly habits* annoyed his family." }
+    ],
+    "sentences": [
+      { "prompt": "My uncle is *very stingy* with money.", "answer": "My uncle is *miserly* with money." },
+      { "prompt": "They gave a *tiny, cheap* tip.", "answer": "They gave a *miserly* tip." }
+    ]
+  },
+  {
+    "word": "deceitful",
+    "meaning": "dishonest; trying to make people believe false things",
+    "partners": [
+      { "phrase": "deceitful behavior", "example": "His *deceitful behavior* cost him the job." },
+      { "phrase": "deceitful practices", "example": "The company was fined for *deceitful practices*." },
+      { "phrase": "cunning and deceitful", "example": "The villain was *cunning and deceitful*." }
+    ],
+    "sentences": [
+      { "prompt": "He was *very dishonest* with his team.", "answer": "He was *deceitful* with his team." },
+      { "prompt": "The ad was *misleading and dishonest*.", "answer": "The ad was *deceitful*." }
+    ]
+  },
+  {
+    "word": "ruthless",
+    "meaning": "cruel, without pity",
+    "partners": [
+      { "phrase": "ruthless leader", "example": "He was a *ruthless leader*." },
+      { "phrase": "ruthless efficiency", "example": "The team played with *ruthless efficiency*." },
+      { "phrase": "ruthless competition", "example": "There's *ruthless competition* in tech." }
+    ],
+    "sentences": [
+      { "prompt": "The dictator was *very cruel*.", "answer": "The dictator was *ruthless*." },
+      { "prompt": "The company was *without mercy* in cutting jobs.", "answer": "The company was *ruthless* in cutting jobs." }
+    ]
+  },
+  {
+    "word": "recapitulate",
+    "meaning": "to summarize the main points (formal; often 'recap')",
+    "partners": [
+      { "phrase": "to recapitulate", "example": "*To recapitulate*, we have three goals." },
+      { "phrase": "recapitulate the main points", "example": "Let me *recapitulate the main points*." },
+      { "phrase": "quick recap", "example": "Here's a *quick recap* of the meeting." }
+    ],
+    "sentences": [
+      { "prompt": "Let me *summarize* what we discussed.", "answer": "Let me *recapitulate* what we discussed." },
+      { "prompt": "At the end, she *repeated the main points*.", "answer": "At the end, she *recapitulated*." }
+    ]
+  },
+  {
+    "word": "consolidate",
+    "meaning": "to combine into one; to make stronger",
+    "partners": [
+      { "phrase": "consolidate debt", "example": "They *consolidated* their *debt* into one loan." },
+      { "phrase": "consolidate power", "example": "The leader *consolidated power*." },
+      { "phrase": "consolidate files", "example": "*Consolidate* the *files* into one folder." }
+    ],
+    "sentences": [
+      { "prompt": "Let's *combine* the three reports into one.", "answer": "Let's *consolidate* the three reports into one." },
+      { "prompt": "The win *made* their lead *stronger*.", "answer": "The win *consolidated* their lead." }
+    ]
+  },
+  {
+    "word": "fortify",
+    "meaning": "to make stronger, especially against attack",
+    "partners": [
+      { "phrase": "fortify defenses", "example": "The army *fortified* its *defenses*." },
+      { "phrase": "heavily fortified", "example": "The base is *heavily fortified*." },
+      { "phrase": "fortified with", "example": "The cereal is *fortified with* vitamins." }
+    ],
+    "sentences": [
+      { "prompt": "They *made* the walls *stronger*.", "answer": "They *fortified* the walls." },
+      { "prompt": "Exercise *strengthens* your bones.", "answer": "Exercise *fortifies* your bones." }
+    ]
+  },
+  {
+    "word": "conceal",
+    "meaning": "to hide something",
+    "partners": [
+      { "phrase": "conceal the truth", "example": "He tried to *conceal the truth*." },
+      { "phrase": "conceal emotions", "example": "She couldn't *conceal* her *emotions*." },
+      { "phrase": "concealed weapon", "example": "Carrying a *concealed weapon* requires a permit." }
+    ],
+    "sentences": [
+      { "prompt": "He *hid* the gift in the closet.", "answer": "He *concealed* the gift in the closet." },
+      { "prompt": "She tried to *hide* her disappointment.", "answer": "She tried to *conceal* her disappointment." }
+    ]
+  },
+  {
+    "word": "rectify",
+    "meaning": "to correct something that is wrong",
+    "partners": [
+      { "phrase": "rectify the situation", "example": "We need to *rectify the situation* quickly." },
+      { "phrase": "rectify a mistake", "example": "She worked late to *rectify the mistake*." },
+      { "phrase": "rectify the problem", "example": "The update will *rectify the problem*." }
+    ],
+    "sentences": [
+      { "prompt": "We must *fix* the error before the deadline.", "answer": "We must *rectify* the error before the deadline." },
+      { "prompt": "He *corrected* the mistake in the report.", "answer": "He *rectified* the mistake in the report." }
+    ]
+  },
+  {
+    "word": "verify",
+    "meaning": "to check that something is true or correct",
+    "partners": [
+      { "phrase": "verify identity", "example": "Please *verify* your *identity*." },
+      { "phrase": "independently verify", "example": "The facts were *independently verified*." },
+      { "phrase": "verify that", "example": "*Verify that* the backup worked." }
+    ],
+    "sentences": [
+      { "prompt": "Please *confirm* the numbers before sending.", "answer": "Please *verify* the numbers before sending." },
+      { "prompt": "I *checked* that the door was locked.", "answer": "I *verified* that the door was locked." }
+    ]
+  },
+  {
+    "word": "foster",
+    "meaning": "to encourage the growth of something",
+    "partners": [
+      { "phrase": "foster teamwork", "example": "Good leaders *foster teamwork*." },
+      { "phrase": "foster growth", "example": "The program *fosters growth* in young people." },
+      { "phrase": "foster a culture", "example": "We want to *foster a culture* of respect." }
+    ],
+    "sentences": [
+      { "prompt": "Coaches try to *encourage* team spirit.", "answer": "Coaches try to *foster* team spirit." },
+      { "prompt": "The class *helps develop* creativity.", "answer": "The class *fosters* creativity." }
+    ]
+  },
+  {
+    "word": "assemble",
+    "meaning": "to gather together; to put parts together",
+    "partners": [
+      { "phrase": "assemble a team", "example": "She *assembled a team* of experts." },
+      { "phrase": "assemble furniture", "example": "It took two hours to *assemble* the *furniture*." },
+      { "phrase": "assemble in", "example": "Soldiers *assembled in* the gym." }
+    ],
+    "sentences": [
+      { "prompt": "Everyone *gathered* in the main hall.", "answer": "Everyone *assembled* in the main hall." },
+      { "prompt": "We *put together* the new desk.", "answer": "We *assembled* the new desk." }
+    ]
+  },
+  {
+    "word": "magnify",
+    "meaning": "to make something look bigger or seem more important",
+    "partners": [
+      { "phrase": "magnify the problem", "example": "Panic will only *magnify the problem*." },
+      { "phrase": "magnifying glass", "example": "Use a *magnifying glass* to read the small print." },
+      { "phrase": "greatly magnified", "example": "The image was *greatly magnified*." }
+    ],
+    "sentences": [
+      { "prompt": "The lens *makes* the text *bigger*.", "answer": "The lens *magnifies* the text." },
+      { "prompt": "Social media *makes* small issues *seem bigger*.", "answer": "Social media *magnifies* small issues." }
+    ]
+  },
+  {
+    "word": "forecast",
+    "meaning": "to predict what will happen",
+    "partners": [
+      { "phrase": "weather forecast", "example": "Check the *weather forecast* before the march." },
+      { "phrase": "forecast growth", "example": "Analysts *forecast growth* next year." },
+      { "phrase": "sales forecast", "example": "The *sales forecast* looks good." }
+    ],
+    "sentences": [
+      { "prompt": "Experts *predict* rain for tomorrow.", "answer": "Experts *forecast* rain for tomorrow." },
+      { "prompt": "They *guess ahead* that prices will rise.", "answer": "They *forecast* that prices will rise." }
+    ]
+  },
+  {
+    "word": "dismiss",
+    "meaning": "to reject an idea; to send someone away",
+    "partners": [
+      { "phrase": "dismiss an idea", "example": "Don't *dismiss the idea* too quickly." },
+      { "phrase": "dismiss a case", "example": "The judge *dismissed the case*." },
+      { "phrase": "class dismissed", "example": "At three o'clock, *class* was *dismissed*." }
+    ],
+    "sentences": [
+      { "prompt": "He *rejected* my suggestion without thinking.", "answer": "He *dismissed* my suggestion without thinking." },
+      { "prompt": "The judge *threw out* the charges.", "answer": "The judge *dismissed* the charges." }
+    ]
   }
 ]
