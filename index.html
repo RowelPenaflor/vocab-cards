@@ -28,7 +28,7 @@
       gap: 8px;
     }
     h1 { font-size: 1.4rem; margin: 8px 0 4px; }
-    .header-buttons { display: flex; gap: 8px; }
+    .header-buttons { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
     .small-btn {
       flex: 0 0 auto;
       padding: 8px 12px;
@@ -72,7 +72,11 @@
     }
     #prompt .hl { text-decoration-color: #fbbf24; }
     #answer .hl { text-decoration-color: #4ade80; }
-    #word { margin: 0 0 4px; font-size: 1.6rem; color: #fbbf24; }
+    #word { margin: 0 0 2px; font-size: 1.6rem; color: #fbbf24; }
+    #word-type { margin: 0 0 8px; font-size: 0.9rem; font-style: italic; color: #93c5fd; }
+    .chips { margin: 0 0 16px; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+    .chips li { padding: 6px 12px; font-size: 0.9rem; background: #334155; border-radius: 999px; }
+    #forms li { background: #1e3a5f; color: #bfdbfe; }
     #meaning { margin: 0 0 16px; color: #cbd5e1; }
     #partners { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
     #partners li { padding: 10px 14px; background: #334155; border-radius: 12px; cursor: pointer; }
@@ -91,6 +95,7 @@
     }
     .speak { flex: 0 0 auto; padding: 14px 18px; background: #334155; color: #e2e8f0; }
     #flip-btn { background: #3b82f6; color: #ffffff; }
+    #skip-btn { flex: 0 0 auto; padding: 14px 16px; background: #475569; color: #ffffff; }
     #again-btn { background: #ef4444; color: #ffffff; }
     .status {
       display: inline-block;
@@ -105,17 +110,17 @@
     .status.review { background: #7c2d12; color: #fed7aa; }
     #gotit-btn { background: #22c55e; color: #0f172a; }
 
-    #learned-panel {
+    #list-panel {
       width: 100%;
       max-width: 480px;
       padding: 20px;
       background: #1e293b;
       border-radius: 16px;
     }
-    #learned-panel h2 { margin: 0 0 4px; font-size: 1.2rem; }
-    #learned-panel p { margin: 0 0 14px; color: #94a3b8; font-size: 0.9rem; }
-    #learned-list { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
-    #learned-list li {
+    #list-panel h2 { margin: 0 0 4px; font-size: 1.2rem; }
+    #list-panel p { margin: 0 0 14px; color: #94a3b8; font-size: 0.9rem; }
+    #panel-list { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    #panel-list li {
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -124,10 +129,10 @@
       background: #334155;
       border-radius: 12px;
     }
-    #learned-list li span { font-weight: 600; color: #fbbf24; }
+    #panel-list li span { font-weight: 600; color: #fbbf24; }
     .putback-btn { flex: 0 0 auto; padding: 8px 12px; font-size: 0.85rem; background: #475569; color: #ffffff; }
     .panel-actions { display: flex; gap: 10px; margin-top: 16px; }
-    #close-learned-btn { background: #3b82f6; color: #ffffff; }
+    #close-panel-btn { background: #3b82f6; color: #ffffff; }
     #reset-btn { background: #7f1d1d; color: #fecaca; }
     [hidden] { display: none !important; }
   </style>
@@ -137,6 +142,7 @@
     <h1>Vocab Cards</h1>
     <div class="header-buttons">
       <button id="learned-btn" class="small-btn">✅ Learned</button>
+      <button id="skipped-btn" class="small-btn">⏭ Skipped</button>
       <button id="mute-btn" class="small-btn" aria-label="Toggle sound">🔊 Sound on</button>
     </div>
   </header>
@@ -156,7 +162,14 @@
         <p class="label">Answer</p>
         <p id="answer"></p>
         <h2 id="word"></h2>
+        <p id="word-type"></p>
         <p id="meaning"></p>
+        <p class="label">Synonyms</p>
+        <ul id="synonyms" class="chips"></ul>
+        <div id="forms-block">
+          <p class="label">Other forms</p>
+          <ul id="forms" class="chips"></ul>
+        </div>
         <p class="label">Word partners</p>
         <ul id="partners"></ul>
       </div>
@@ -165,6 +178,7 @@
     <div class="controls" id="front-controls">
       <button id="speak-front-btn" class="speak" aria-label="Speak sentence">🔊</button>
       <button id="flip-btn">Show Answer</button>
+      <button id="skip-btn">Skip</button>
     </div>
 
     <div class="controls" id="back-controls" hidden>
@@ -174,12 +188,12 @@
     </div>
   </div>
 
-  <div id="learned-panel" hidden>
-    <h2>Learned words</h2>
-    <p>Tap "Put back" to practice a word again.</p>
-    <ul id="learned-list"></ul>
+  <div id="list-panel" hidden>
+    <h2 id="panel-title"></h2>
+    <p id="panel-hint"></p>
+    <ul id="panel-list"></ul>
     <div class="panel-actions">
-      <button id="close-learned-btn">Back to practice</button>
+      <button id="close-panel-btn">Back to practice</button>
       <button id="reset-btn">Start over</button>
     </div>
   </div>

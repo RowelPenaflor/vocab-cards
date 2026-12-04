@@ -1,4 +1,4 @@
-// Vocab Cards: 10-word learning loop with a saved learned pile and review
+// Vocab Cards: 10-word learning loop with learned, skipped and review piles
 
 const STORAGE_PROGRESS = "vocabCardsProgress";
 const STORAGE_OLD_LEARNED = "vocabCardsLearned";
@@ -9,7 +9,7 @@ const REVIEW_EVERY = 10;
 
 let cards = [];
 let byWord = new Map();
-let progress = { learning: [], learned: [], streak: {} };
+let progress = { learning: [], learned: [], skipped: [], streak: {} };
 let muted = loadJSON(STORAGE_MUTED, false) === true;
 let currentCard = null;
 let currentSentence = null;
@@ -17,6 +17,7 @@ let isReview = false;
 let cardsShown = 0;
 let lastWord = null;
 let recentReviews = [];
+let panelMode = "learned";
 
 const el = (id) => document.getElementById(id);
 
@@ -42,25 +43,33 @@ function saveProgress() {
   saveJSON(STORAGE_PROGRESS, progress);
 }
 
-// Load saved progress, migrate the older learned list, and drop unknown words
+// Load saved progress, migrate older data, and drop words no longer in the deck
 function restoreProgress() {
   const saved = loadJSON(STORAGE_PROGRESS, null);
   if (saved && Array.isArray(saved.learning) && Array.isArray(saved.learned)) {
-    progress = { learning: saved.learning, learned: saved.learned, streak: saved.streak || {} };
+    progress = {
+      learning: saved.learning,
+      learned: saved.learned,
+      skipped: Array.isArray(saved.skipped) ? saved.skipped : [],
+      streak: saved.streak || {},
+    };
   } else {
     progress.learned = loadJSON(STORAGE_OLD_LEARNED, []);
   }
   const known = (w) => byWord.has(w);
-  progress.learned = [...new Set(progress.learned.filter(known))];
-  progress.learning = [...new Set(progress.learning.filter((w) => known(w) && !progress.learned.includes(w)))];
+  progress.skipped = [...new Set(progress.skipped.filter(known))];
+  progress.learned = [...new Set(progress.learned.filter((w) => known(w) && !progress.skipped.includes(w)))];
+  progress.learning = [...new Set(progress.learning.filter(
+    (w) => known(w) && !progress.learned.includes(w) && !progress.skipped.includes(w)
+  ))];
   Object.keys(progress.streak).forEach((w) => {
     if (!progress.learning.includes(w)) delete progress.streak[w];
   });
 }
 
-// Words not yet in learning or learned
+// Words not yet in learning, learned or skipped
 function bankWords() {
-  const used = new Set([...progress.learning, ...progress.learned]);
+  const used = new Set([...progress.learning, ...progress.learned, ...progress.skipped]);
   return cards.map((c) => c.word).filter((w) => !used.has(w));
 }
 
@@ -99,20 +108,19 @@ function pickNext() {
   cardsShown += 1;
 
   const reviewDue = cardsShown % REVIEW_EVERY === 0 && progress.learned.length > 0;
-  if (reviewDue || (progress.learning.length === 0 && progress.learned.length > 0)) {
+  const onlyLearnedLeft = progress.learning.length === 0 && progress.learned.length > 0;
+  if (reviewDue || onlyLearnedLeft) {
     let pool = progress.learned.filter((w) => !recentReviews.includes(w));
     if (pool.length === 0) pool = progress.learned;
     const word = randomFrom(pool);
     recentReviews.push(word);
     while (recentReviews.length > Math.min(5, progress.learned.length - 1)) recentReviews.shift();
-    if (progress.learning.length > 0 || reviewDue) {
-      showCard(byWord.get(word), true);
-      return;
-    }
+    showCard(byWord.get(word), true);
+    return;
   }
 
   if (progress.learning.length === 0) {
-    showAllLearned();
+    showEmpty();
     return;
   }
 
@@ -142,6 +150,16 @@ function plain(text) {
 
 function marked(text) {
   return text.split("*").filter((_, i) => i % 2 === 1).join(", ");
+}
+
+function renderChips(listId, items) {
+  const list = el(listId);
+  list.innerHTML = "";
+  (items || []).forEach((text) => {
+    const item = document.createElement("li");
+    item.textContent = text;
+    list.appendChild(item);
+  });
 }
 
 // Build the word partner list; supports plain strings or { phrase, example }
@@ -190,22 +208,29 @@ function showCard(card, review) {
   renderMarked(el("prompt"), currentSentence.prompt);
   renderMarked(el("answer"), currentSentence.answer);
   el("word").textContent = card.word;
+  el("word-type").textContent = card.type || "";
   el("meaning").textContent = card.meaning;
+  renderChips("synonyms", card.synonyms);
+  renderChips("forms", card.forms);
+  el("forms-block").hidden = !(card.forms && card.forms.length);
   renderPartners(card.partners);
 
   el("again-btn").textContent = review ? "Still learning" : "Again";
   el("back").hidden = true;
   el("back-controls").hidden = true;
   el("front-controls").hidden = false;
+  el("flip-btn").hidden = false;
+  el("skip-btn").hidden = false;
   updateSoundUI();
 }
 
-function showAllLearned() {
+function showEmpty() {
   currentCard = null;
   el("card-status").hidden = true;
   el("front-label").hidden = true;
-  el("prompt").textContent =
-    "You've learned all " + cards.length + " words! Open ✅ Learned to practice some again.";
+  el("prompt").textContent = progress.skipped.length
+    ? "No words left to practice. Open ⏭ Skipped to bring some back."
+    : "You've learned all " + cards.length + " words! Open ✅ Learned to practice some again.";
   el("back").hidden = true;
   el("back-controls").hidden = true;
   el("front-controls").hidden = true;
@@ -218,6 +243,7 @@ function updateCounter() {
     "Learning " + progress.learning.length + " · Learned " + done + " · Bank " + bankWords().length;
   el("progress-bar").style.width = total ? (done / total) * 100 + "%" : "0";
   el("learned-btn").textContent = "✅ Learned (" + done + ")";
+  el("skipped-btn").textContent = "⏭ Skipped (" + progress.skipped.length + ")";
 }
 
 function flipCard() {
@@ -256,28 +282,47 @@ function gotIt() {
   pickNext();
 }
 
-// Learned panel
-function openLearned() {
-  renderLearnedList();
+// Set the current word aside; a new word replaces it in the learning set
+function skipCard() {
+  if (!currentCard) return;
+  const w = currentCard.word;
+  progress.learning = progress.learning.filter((x) => x !== w);
+  progress.learned = progress.learned.filter((x) => x !== w);
+  if (!progress.skipped.includes(w)) progress.skipped.push(w);
+  delete progress.streak[w];
+  saveProgress();
+  pickNext();
+}
+
+// Learned / Skipped panel
+function openPanel(mode) {
+  panelMode = mode;
+  el("panel-title").textContent = mode === "learned" ? "Learned words" : "Skipped words";
+  el("panel-hint").textContent = mode === "learned"
+    ? "Tap \"Put back\" to practice a word again."
+    : "Tap \"Put back\" to add a word to your practice set.";
+  el("reset-btn").hidden = mode !== "learned";
+  renderPanelList();
   el("practice-view").hidden = true;
-  el("learned-panel").hidden = false;
+  el("list-panel").hidden = false;
   if ("speechSynthesis" in window) window.speechSynthesis.cancel();
 }
 
-function closeLearned() {
-  el("learned-panel").hidden = true;
+function closePanel() {
+  el("list-panel").hidden = true;
   el("practice-view").hidden = false;
   pickNext();
 }
 
-function renderLearnedList() {
-  const list = el("learned-list");
+function renderPanelList() {
+  const list = el("panel-list");
   list.innerHTML = "";
-  const words = [...progress.learned].sort();
+  const source = panelMode === "learned" ? progress.learned : progress.skipped;
+  const words = [...source].sort();
 
   if (words.length === 0) {
     const item = document.createElement("li");
-    item.textContent = "No learned words yet.";
+    item.textContent = panelMode === "learned" ? "No learned words yet." : "No skipped words.";
     list.appendChild(item);
   }
 
@@ -288,27 +333,30 @@ function renderLearnedList() {
     const btn = document.createElement("button");
     btn.className = "putback-btn";
     btn.textContent = "Put back";
-    btn.addEventListener("click", () => {
-      progress.learned = progress.learned.filter((x) => x !== word);
-      if (!progress.learning.includes(word)) progress.learning.push(word);
-      progress.streak[word] = 0;
-      saveProgress();
-      updateCounter();
-      renderLearnedList();
-    });
+    btn.addEventListener("click", () => putBack(word));
     item.appendChild(label);
     item.appendChild(btn);
     list.appendChild(item);
   });
 }
 
+function putBack(word) {
+  progress.learned = progress.learned.filter((x) => x !== word);
+  progress.skipped = progress.skipped.filter((x) => x !== word);
+  if (!progress.learning.includes(word)) progress.learning.push(word);
+  progress.streak[word] = 0;
+  saveProgress();
+  updateCounter();
+  renderPanelList();
+}
+
 function resetAll() {
-  if (!window.confirm("Start over? All words go back to the bank.")) return;
-  progress = { learning: [], learned: [], streak: {} };
+  if (!window.confirm("Start over? Learned and practice words go back to the bank. Skipped words stay skipped.")) return;
+  progress = { learning: [], learned: [], skipped: progress.skipped, streak: {} };
   saveProgress();
   refillLearning();
   updateCounter();
-  renderLearnedList();
+  renderPanelList();
 }
 
 // Speech
@@ -355,12 +403,14 @@ function toggleMute() {
 }
 
 el("mute-btn").addEventListener("click", toggleMute);
-el("learned-btn").addEventListener("click", openLearned);
-el("close-learned-btn").addEventListener("click", closeLearned);
+el("learned-btn").addEventListener("click", () => openPanel("learned"));
+el("skipped-btn").addEventListener("click", () => openPanel("skipped"));
+el("close-panel-btn").addEventListener("click", closePanel);
 el("reset-btn").addEventListener("click", resetAll);
 el("speak-front-btn").addEventListener("click", speakFront);
 el("speak-back-btn").addEventListener("click", speakBack);
 el("flip-btn").addEventListener("click", flipCard);
+el("skip-btn").addEventListener("click", skipCard);
 el("again-btn").addEventListener("click", again);
 el("gotit-btn").addEventListener("click", gotIt);
 
